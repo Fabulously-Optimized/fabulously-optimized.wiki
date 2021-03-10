@@ -1,0 +1,26 @@
+## CurseForge Launcher
+1. Go to [Files](https://www.curseforge.com/minecraft/modpacks/fabulously-optimized/files)
+1. Hit Install on the topmost version, accept the prompt if asked. 
+* Or search "Fabulously Optimized" within the launcher itself and click Install.
+
+## MultiMC
+1. Go to [Files](https://www.curseforge.com/minecraft/modpacks/fabulously-optimized/files)
+2. Download the latest MultiMC ZIP 
+3. Drag it to MultiMC window.
+
+## GDLauncher
+1. Click + on bottom left corner
+1. Select Twitch tab
+1. Search for "Fabulously Optimized"
+1. Click Download Latest
+1. Click the arrow on the bottom right
+
+## Minecraft Launcher (the vanilla) or any other launcher
+1. Download and install [Fabric Loader](https://fabricmc.net/use/) for the launcher you prefer
+1. [Open your Minecraft folder](https://help.minecraft.net/hc/en-us/articles/360035131551-Where-are-Minecraft-files-stored-)
+1. Go to [Files](https://www.curseforge.com/minecraft/modpacks/fabulously-optimized/files)
+1. Download the latest MultiMC version of the pack
+1. Open the zip file, go to _Fabulously Optimized x.x.x_ > _.minecraft_
+1. Copy config and mods folders to your .minecraft folder, if asked - replace the files
+1. Launch the Fabric profile
+1. If you now see "Fabulously Optimized" in the right bottom corner, you're done!

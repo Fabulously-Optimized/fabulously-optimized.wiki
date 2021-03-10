@@ -1,4 +1,4 @@
-Some great benefits you'll get by giving up Optifine
+Some great benefits you'll get by giving up Optifine:
 
 * **Sodium** doubles or triples your FPS, even more than Optifine
 * **Phosphor** makes the chunks load a lot faster, similar to Bedrock Edition

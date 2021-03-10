@@ -17,4 +17,4 @@ Note that parity with Optifine is not perfect just yet. While we have great perf
 
 If you want to show your support for them, [please react with emoji on this issue](https://github.com/jellysquid3/sodium-fabric/issues/5).
 
-Otherwise, there are [a few options for shaders](https://github.com/Madis0/fabulously-optimized/wiki/Getting-shaders) and developers can also help out with building [Indium mod](https://github.com/comp500/Indium).
+Otherwise, there are [a few options for shaders](https://github.com/Madis0/fabulously-optimized/wiki/Getting-shaders) and developers can also help out with the [Indium mod](https://github.com/comp500/Indium).

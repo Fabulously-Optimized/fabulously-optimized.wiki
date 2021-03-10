@@ -7,6 +7,6 @@ Some great benefits you'll get by giving up Optifine:
 
 See the video below for some of those in action:
 
-[![JellySquid mods introduction](https://img.youtube.com/vi/LjqU_RqVcbU/0.jpg)](https://www.youtube.com/watch?v=LjqU_RqVcbU)
+[![CaffeineMC mods introduction](https://img.youtube.com/vi/LjqU_RqVcbU/0.jpg)](https://www.youtube.com/watch?v=LjqU_RqVcbU)
 
 Fabulously Optimized includes all of them and more!

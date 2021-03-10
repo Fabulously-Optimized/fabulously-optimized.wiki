@@ -1,0 +1,5 @@
+Fabulously Optimized is a strictly client-sided modpack. While some of the performance-enhancing mods may work server-side, I have not tested them on a server and will not do so.
+
+For most people I recommend using [Paper](https://papermc.io), which is a performance-optimized fork of Spigot. If you still like Fabric a lot, though, you can also [use that on a server](https://fabricmc.net/use/?page=server) and check out [this gist](https://gist.github.com/comp500/12417ee3685f6204362e933c9bcde603) for some great server-side mods.
+
+If you need a host, [try out BisectHosting](https://bisecthosting.com/robotkoer) and use promo code `robotkoer` for 25% off for the first month.

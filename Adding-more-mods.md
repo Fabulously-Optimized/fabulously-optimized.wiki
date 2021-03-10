@@ -1,0 +1,44 @@
+While I only intend to add mods that fit vanilla style, you are free to add any Fabric mod you want for your Minecraft!
+
+This tutorial is with an assumption that you have the pack already installed and launcher opened.
+
+### CurseForge Launcher
+
+1. Go to My Modpacks, click on Fabulously Optimized
+1. Click on the three dots, select Profile Options
+1. Check "Allow content management for this profile", click Done
+1. Click Add More Content, set "Filter by" to Fabric
+1. Choose any mod you want and click Install. You can manage them later under Installed Mods tab
+1. Run the game by clicking Play. You should now have the new mod(s) installed!
+ 
+
+### GDLauncher:
+
+1. Right click Fabulously Optimized, click on Manage
+1. Select Mods and Add Mod
+1. Choose any mod you want (make sure it is for Fabric) and click Download
+1. Close the sub-window and click on Fabulously Optimized to run the game. You should now have the new mod(s) installed!
+ 
+### MultiMC
+
+1. Click Instance Folder, inside it open "mods".
+1. Open [CurseForge mods page, set Game Version to Fabric](https://www.curseforge.com/minecraft/mc-mods?filter-game-version=2020709689:7499)
+1. Choose any mod you want, and go to its Files page
+1. Make sure you download the latest version that is compatible with Fabric and your Minecraft version
+1. Once downloaded, copy the JAR file to the pack's "mods" folder.
+1. Run the game as usual. You should now have the new mod(s) installed!
+ 
+### Minecraft Launcher (vanilla)
+
+1. Open the pack's folder by clicking the folder icon, inside it open "mods".
+1. Open [CurseForge mods page, set Game Version to Fabric](https://www.curseforge.com/minecraft/mc-mods?filter-game-version=2020709689:7499)
+1. Choose any mod you want, and go to its Files page
+1. Make sure you download the latest version that is compatible with Fabric and your Minecraft version
+1. Once downloaded, copy the JAR file to the pack's "mods" folder.
+1. Run the game as usual. You should now have the new mod(s) installed!
+
+## Other hints
+
+* Coming from Forge and don't know what to install? Check out the [community list of equivalent mods](https://gist.github.com/TrueCP6/4853f15015b210fd3b1e210e9e485f83#file-forge-to-fabric-ports-md).
+* Is Curseforge search too confusing for you? Try [FiberMC](https://fibermc.com), an alternative site displaying only Fabric mods from Curseforge with a fast and flexible search.
+* Looking for Fabric-exclusive mods? [Modrinth](https://modrinth.com/mods?q=&f=categories%3Afabric) is a new modding platform where many Fabric developers go nowadays, which has some cool stuff you'll not find on Curseforge.

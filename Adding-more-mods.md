@@ -39,6 +39,7 @@ This tutorial is with an assumption that you have the pack already installed and
 
 ## Other hints
 
+* Want to suggest your mod to everyone? Check out [the issues of this repo](https://github.com/Madis0/fabulously-optimized/issues).
 * Coming from Forge and don't know what to install? Check out the [community list of equivalent mods](https://gist.github.com/TrueCP6/4853f15015b210fd3b1e210e9e485f83#file-forge-to-fabric-ports-md).
 * Is Curseforge search too confusing for you? Try [FiberMC](https://fibermc.com), an alternative site displaying only Fabric mods from Curseforge with a fast and flexible search.
 * Looking for Fabric-exclusive mods? [Modrinth](https://modrinth.com/mods?q=&f=categories%3Afabric) is a new modding platform where many Fabric developers go nowadays, which has some cool stuff you'll not find on Curseforge.

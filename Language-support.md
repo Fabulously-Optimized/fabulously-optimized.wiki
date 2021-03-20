@@ -4,7 +4,7 @@ I support people using Minecraft in their language and would like to promote tha
 2. On every page, find the Issues or Source link at the top
 3. Read the readme, wiki and/or issues to see if there is already a translation platform. If yes, go there.
 4. If not, go to Code tab and browse the folders in order:
-`src` -> `main` -> _resources_ -> `assets` -> `(mod's name)` -> `lang` -> `en_us.json`
+`src` -> `main` -> `resources` -> `assets` -> `(mod's name)` -> `lang` -> `en_us.json`
 5. Open the file and copy it's full text
 6. Go back to `lang` folder, click Add file -> Create new file
 7. You'll fork the project and have a new file window open. Name the file as `language_code.json`, such as `et_ee.json`. [Language codes can be found here](https://minecraft.gamepedia.com/Language#Available_languages)

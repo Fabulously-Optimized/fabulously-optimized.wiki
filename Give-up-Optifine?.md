@@ -5,7 +5,7 @@ Some great benefits you'll get by giving up Optifine:
 * **Lithium** improves the overall performance of game physics and mobs
 * **Hydrogen** reduces the RAM usage of the game, even with many mods
 
-All of those mods are included in this modpack. See the video below for some of those in action:
+See the video below for some of those in action:
 
 [![CaffeineMC mods introduction](https://img.youtube.com/vi/LjqU_RqVcbU/0.jpg)](https://www.youtube.com/watch?v=LjqU_RqVcbU)
 

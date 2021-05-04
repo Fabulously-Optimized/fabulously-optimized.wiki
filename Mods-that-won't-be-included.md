@@ -4,13 +4,16 @@ List of mods that have been suggested but will not be included in this pack with
 
 * [Tic-TACS](https://github.com/Gegy/tic-tacs) [(why?)](https://github.com/Madis0/fabulously-optimized/issues/34) - makes chunk loading faster
 * [Hopper Optimizations](https://github.com/2No2Name/hopperOptimizations) [(why?)](https://github.com/Madis0/fabulously-optimized/issues/40) - reduces hopper lag
-
+* [DimensionalThreading](https://github.com/WearBlackAllDay/DimensionalThreading) [(why?)](https://github.com/Madis0/fabulously-optimized/issues/42) - optimizes performance between world dimensions
+* [FastBench](https://www.curseforge.com/minecraft/mc-mods/fastbench-for-fabric) [(why?)](https://github.com/Madis0/fabulously-optimized/issues/43) - improves crafting table performance
+* [Overworld Two](https://www.curseforge.com/minecraft/mc-mods/overworld-two) [(why?)](https://github.com/Madis0/fabulously-optimized/issues/44) - adds faster vanilla-like world generation
 
 ### Pretty
 
 * [TexTweaks](https://www.curseforge.com/minecraft/mc-mods/textweaks) [(why?)](https://github.com/Madis0/fabulously-optimized/issues/13) - upscales lower resolution textures to a higher resolution
 * [HUDTweaks](https://www.curseforge.com/minecraft/mc-mods/hudtweaks) [(why?)](https://github.com/Madis0/fabulously-optimized/issues/16) - makes the vanilla HUD customizable
 * [ResolutionControl+](https://www.curseforge.com/minecraft/mc-mods/resolutioncontrol) [(why?)](https://github.com/Madis0/fabulously-optimized/issues/20) - allows changing the scaling of the renderer, taking high-res screenshots
+* [Bobby](https://www.curseforge.com/minecraft/mc-mods/bobby) [(why?)](https://github.com/Madis0/fabulously-optimized/issues/46) - saves parts of multiplayer worlds to imitate longer render distance
 
 ### Functional
 

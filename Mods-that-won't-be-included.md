@@ -13,6 +13,7 @@ Note that I will also not add mods that derive really far from vanilla UX, such 
 
 ### Pretty
 
+* [Seamless Loading Screen](https://www.curseforge.com/minecraft/mc-mods/seamless-loading-screen) [(why?)](https://github.com/Madis0/fabulously-optimized/issues/7) - shows a fake screenshot while the world is loading
 * [TexTweaks](https://www.curseforge.com/minecraft/mc-mods/textweaks) [(why?)](https://github.com/Madis0/fabulously-optimized/issues/13) - upscales lower resolution textures to a higher resolution
 * [HUDTweaks](https://www.curseforge.com/minecraft/mc-mods/hudtweaks) [(why?)](https://github.com/Madis0/fabulously-optimized/issues/16) - makes the vanilla HUD customizable
 * [ResolutionControl+](https://www.curseforge.com/minecraft/mc-mods/resolutioncontrol) [(why?)](https://github.com/Madis0/fabulously-optimized/issues/20) - allows changing the scaling of the renderer, taking high-res screenshots

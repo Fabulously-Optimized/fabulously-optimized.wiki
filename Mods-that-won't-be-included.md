@@ -4,6 +4,7 @@ Note that I will also not add mods that derive really far from vanilla UX, such 
 
 ### Smooth
 
+* [Krypton](https://www.curseforge.com/minecraft/mc-mods/krypton) [(why?)](https://github.com/Madis0/fabulously-optimized/issues/9) - improves "networking stack", so possibly world loading and multiplayer
 * [Tic-TACS](https://github.com/Gegy/tic-tacs) [(why?)](https://github.com/Madis0/fabulously-optimized/issues/34) - makes chunk loading faster
 * [Hopper Optimizations](https://github.com/2No2Name/hopperOptimizations) [(why?)](https://github.com/Madis0/fabulously-optimized/issues/40) - reduces hopper lag
 * [DimensionalThreading](https://github.com/WearBlackAllDay/DimensionalThreading) [(why?)](https://github.com/Madis0/fabulously-optimized/issues/42) - optimizes performance between world dimensions
@@ -19,7 +20,6 @@ Note that I will also not add mods that derive really far from vanilla UX, such 
 
 ### Functional
 
-* [Krypton](https://www.curseforge.com/minecraft/mc-mods/krypton) [(why?)](https://github.com/Madis0/fabulously-optimized/issues/9) - improves "networking stack", so possibly world loading and multiplayer
 * [CraftPresence](https://www.curseforge.com/minecraft/mc-mods/craftpresence) [(why?)](https://github.com/Madis0/fabulously-optimized/issues/14) - Shows detailed custom text/icon as Discord status
 * [ViaFabric](https://www.curseforge.com/minecraft/mc-mods/viafabric) and [multiconnect](https://www.curseforge.com/minecraft/mc-mods/multiconnect) [(why?)](https://github.com/Madis0/fabulously-optimized/issues/15) - adds support for playing old servers in a new client
 * [RandomPatches](https://www.curseforge.com/minecraft/mc-mods/randompatches-fabric) [(why?)](https://github.com/Madis0/fabulously-optimized/issues/26) - fixes some Minecraft bugs

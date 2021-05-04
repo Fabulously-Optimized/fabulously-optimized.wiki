@@ -23,3 +23,5 @@ List of mods that have been suggested but will not be included in this pack with
 * [RandomPatches](https://www.curseforge.com/minecraft/mc-mods/randompatches-fabric) [(why?)](https://github.com/Madis0/fabulously-optimized/issues/26) - fixes some Minecraft bugs
 * [No Annoying Settings](https://www.curseforge.com/minecraft/mc-mods/no-annoying-settings) [(why?)](https://github.com/Madis0/fabulously-optimized/issues/29) - changes some default settings for any modpack
 * [RecipeUnlocker](https://github.com/gbl/RecipeUnlocker) [(why?)](https://github.com/Madis0/fabulously-optimized/issues/33) - unlocks all crafting recipes on any world/server
+
+If you're looking for mods that used to be in the modpack but are now removed, [see the changelog](https://github.com/Madis0/fabulously-optimized/blob/main/CHANGELOG.md).

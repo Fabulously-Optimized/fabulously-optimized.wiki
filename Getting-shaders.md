@@ -1,4 +1,4 @@
-Unfortunately, Fabulously Optimized does not allow for simple shader pack installation just yet. However, [there is work going on for it in the form of Iris](https://github.com/IrisShaders/Iris#current-state). If you are a developer or know what "compiling" means, feel free to check it out!
+Unfortunately, Fabulously Optimized does not allow for simple Optifine-compatible shader pack installation just yet. However, [there is work going on for it in the form of Iris](https://github.com/IrisShaders/Iris#current-state). If you are a developer or know what "compiling" means, feel free to check it out!
 
 Otherwise there are a few options you can try now: 
 

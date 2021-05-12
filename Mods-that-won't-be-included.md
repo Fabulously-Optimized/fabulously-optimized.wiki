@@ -18,6 +18,7 @@ Note that I will also not add mods that derive really far from vanilla UX, such 
 * [HUDTweaks](https://www.curseforge.com/minecraft/mc-mods/hudtweaks) [(why?)](https://github.com/Madis0/fabulously-optimized/issues/16) - makes the vanilla HUD customizable
 * [ResolutionControl+](https://www.curseforge.com/minecraft/mc-mods/resolutioncontrol) [(why?)](https://github.com/Madis0/fabulously-optimized/issues/20) - allows changing the scaling of the renderer, taking high-res screenshots
 * [Bobby](https://www.curseforge.com/minecraft/mc-mods/bobby) [(why?)](https://github.com/Madis0/fabulously-optimized/issues/46) - saves parts of multiplayer worlds to imitate longer render distance
+* [MiniHUD](https://www.curseforge.com/minecraft/mc-mods/minihud) [(why?)](https://github.com/Madis0/fabulously-optimized/issues/11) - adds textual information, hover overlays and a lot more
 
 ### Functional
 

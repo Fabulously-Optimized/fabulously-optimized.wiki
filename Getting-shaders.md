@@ -14,7 +14,7 @@ Otherwise there are a few options you can try now:
 
 3. [Basic Shaders for Vanilla 1.16 resource pack](https://github.com/bradleyq/mc_vanilla_shaders#basic-shaders-for-vanilla-116)
 
-[![Basic Shaders for Vanilla 1.16](https://img.youtube.com/vi/6_sUtxLbaK4/0.jpg)](https://youtu.be/6_sUtxLbaK4?t=13)
+[![Basic Shaders for Vanilla 1.16](https://img.youtube.com/vi/dRnlaRx3zBY/0.jpg)](https://youtu.be/dRnlaRx3zBY?t=24)
 
 4. Sildur's [Fabulous Shaders resource pack](https://sildurs-shaders.github.io/downloads/) [(configuring instructions)](https://sildurs-shaders.github.io/install/#fabulous)
 

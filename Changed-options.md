@@ -1,5 +1,7 @@
 Starting with version 2.0, Fabulously Optimized will change some default options of Minecraft to improve the gameplay.
 
+## Options
+
 | Option | Description | Vanilla | Modpack | Why changed? |
 |-|-|-|-|-|
 | autoJump | Makes the player jump when approaching a 1-height block | true | false | In vanilla it is more annoying than useful, many people disable it |
@@ -12,4 +14,15 @@ Starting with version 2.0, Fabulously Optimized will change some default options
 | skipMultiplayerWarning | Whether to skip the legal disclaimer when opening the multiplayer screen | false | true | I expect my users to already know that the third party servers are not owned or monitored by Mojang Studios or Microsoft |
 | joinedFirstServer | Whether to display the hint for [Social Interactions](https://minecraft.fandom.com/wiki/Social_Interactions_screen) | false | true | I expect my users to already know that Social Interactions can be opened with P |
 
-See also - [Minecraft Wiki: options.txt](https://minecraft.fandom.com/wiki/Options.txt#Java_Edition)
+## Keybinds
+
+| Option | Description | Default | Modpack | Why changed? |
+|-|-|-|-|-|
+| Vanilla: Save Hotbar Activator | Saves your hotbar if this key and a number key are held | c | none | This key is more often used for zoom |
+| WI Zoom: Zoom | Zooms the view when the key is held | v | c | This key is more often used for zoom |
+| Canvas: Debug Next Image | (I don't know, something for debugging) | ] | none | Not needed + Canvas is temporary |
+| Canvas: Debug Previous Image | (I don't know, something for debugging) | [ | none | Not needed + Canvas is temporary |
+| Canvas: Recompile Shaders | (I don't know, something for debugging) | = | none | Not needed + Canvas is temporary |
+| Canvas: Toggle Debug View | (I don't know, something for debugging) | ` | none | Not needed + Canvas is temporary |
+
+See also: [Minecraft Wiki: options.txt](https://minecraft.fandom.com/wiki/Options.txt#Java_Edition) and [issue #30](https://github.com/Madis0/fabulously-optimized/issues/30)

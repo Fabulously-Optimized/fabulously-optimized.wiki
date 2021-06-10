@@ -11,7 +11,7 @@ Starting with version 2.0, Fabulously Optimized will change some default options
 | gamma | Screen brightness | 0.0 | 0.5 | Better view at night and in dark caves, +50% compared to vanilla's Moody |
 | guiScale | Size of the menu and interface elements | 0 | 3 | 3 is usable on all screens, 0 (Auto) can get too large on Full HD and larger screens |
 | tutorialStep | The next step of [tutorial hints](https://minecraft.fandom.com/wiki/Tutorial_hints) | movement | none | If you know how to install a modpack, you probably don't need those tutorials anymore |
-| skipMultiplayerWarning | Whether to skip the legal disclaimer when opening the multiplayer screen | false | true | I expect my users to already know that the third party servers are not owned or monitored by Mojang Studios or Microsoft |
+| skipMultiplayerWarning | Whether to skip [the legal disclaimer](https://minecraft.fandom.com/wiki/File:Multiplayer_disclaimer.png) when opening the multiplayer screen | false | true | I expect my users to already know that the third party servers are not owned or monitored by Mojang Studios or Microsoft |
 | joinedFirstServer | Whether to display the hint for [Social Interactions](https://minecraft.fandom.com/wiki/Social_Interactions_screen) | false | true | I expect my users to already know that Social Interactions can be opened with P |
 
 ## Keybinds

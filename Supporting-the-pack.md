@@ -1,0 +1,7 @@
+So you like this modpack and want to support me? That's great! In this page I have listed the ways you can contribute.
+
+* **Download the pack** - seriously, that helps me and the mods the most. More downloads for the pack = more users = more popularity. Every download also contributes to the Curseforge rewards system, meaning both me and the modders can get monetary rewards. Yay!
+* **Give feedback to pack** - giving your ideas on what to add or change about the pack makes sure that we all can get the best quality out of it.
+* **Contribute to mods** - simple things like reporting bugs when you encounter an issue, [translating your language](https://github.com/Madis0/fabulously-optimized/wiki/Language-support) or - if you know how to - making pull requests for code fixes do really help out the mods.
+* **Patreon the mods** - some mods have Patreon accounts, such as [JellySquid](https://www.patreon.com/jellysquid) (developer of Sodium/Lithium/Phosphor/Hydrogen) and [coderbot](https://www.patreon.com/coderbot) (developer of IrisShaders, a mod giving Optifine shaders support).
+* **Create a Minecraft server** - [this BisectHosting affiliate link](https://www.bisecthosting.com/clients/aff.php?aff=2604) will give you 25% off for the first month. Having more users there can give me some monetary benefits similar to CF rewards.

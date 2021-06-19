@@ -11,6 +11,7 @@ Note that I will also not add mods that derive really far from vanilla UX, such 
 * [FastBench](https://www.curseforge.com/minecraft/mc-mods/fastbench-for-fabric) [(why?)](https://github.com/Madis0/fabulously-optimized/issues/43) - improves crafting table performance
 * [Overworld Two](https://www.curseforge.com/minecraft/mc-mods/overworld-two) [(why?)](https://github.com/Madis0/fabulously-optimized/issues/44) - adds faster vanilla-like world generation
 * [Fade In Chunks](https://www.curseforge.com/minecraft/mc-mods/fade-in-chunks) [(why?)](https://github.com/Madis0/fabulously-optimized/issues/49) - adds Bedrock-style chunk loading
+* [DashLoader](https://www.curseforge.com/minecraft/mc-mods/dashloader) [(why?)](https://github.com/Madis0/fabulously-optimized/issues/48) - makes game startup faster
 
 ### Pretty
 

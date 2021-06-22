@@ -9,6 +9,7 @@ Note that I will also not add mods that derive really far from vanilla UX, such 
 * [Hopper Optimizations](https://github.com/2No2Name/hopperOptimizations) [(why?)](https://github.com/Madis0/fabulously-optimized/issues/40) - reduces hopper lag
 * [DimensionalThreading](https://github.com/WearBlackAllDay/DimensionalThreading) [(why?)](https://github.com/Madis0/fabulously-optimized/issues/42) - optimizes performance between world dimensions
 * [FastBench](https://www.curseforge.com/minecraft/mc-mods/fastbench-for-fabric) [(why?)](https://github.com/Madis0/fabulously-optimized/issues/43) - improves crafting table performance
+* [Fast Furnace](https://www.curseforge.com/minecraft/mc-mods/fast-furnace-for-fabric) [(why?)](https://github.com/Madis0/fabulously-optimized/issues/41#issuecomment-865797538) - improves furnace performance (does not increase smelting speed)
 * [Overworld Two](https://www.curseforge.com/minecraft/mc-mods/overworld-two) [(why?)](https://github.com/Madis0/fabulously-optimized/issues/44) - adds faster vanilla-like world generation
 * [Fade In Chunks](https://www.curseforge.com/minecraft/mc-mods/fade-in-chunks) [(why?)](https://github.com/Madis0/fabulously-optimized/issues/49) - adds Bedrock-style chunk loading
 * [DashLoader](https://www.curseforge.com/minecraft/mc-mods/dashloader) [(why?)](https://github.com/Madis0/fabulously-optimized/issues/48) - makes game startup faster
@@ -20,7 +21,7 @@ Note that I will also not add mods that derive really far from vanilla UX, such 
 * [HUDTweaks](https://www.curseforge.com/minecraft/mc-mods/hudtweaks) [(why?)](https://github.com/Madis0/fabulously-optimized/issues/16) - makes the vanilla HUD customizable
 * [ResolutionControl+](https://www.curseforge.com/minecraft/mc-mods/resolutioncontrol) [(why?)](https://github.com/Madis0/fabulously-optimized/issues/20) - allows changing the scaling of the renderer, taking high-res screenshots
 * [Bobby](https://www.curseforge.com/minecraft/mc-mods/bobby) [(why?)](https://github.com/Madis0/fabulously-optimized/issues/46) - saves parts of multiplayer worlds to imitate longer render distance
-* [MiniHUD](https://www.curseforge.com/minecraft/mc-mods/minihud) [(why?)](https://github.com/Madis0/fabulously-optimized/issues/31) - adds textual information, hover overlays and a lot more
+* [Chime](https://www.curseforge.com/minecraft/mc-mods/chime-fabric) [(why?)](https://github.com/Madis0/fabulously-optimized/issues/77) - allows custom item models
 
 ### Functional
 
@@ -30,5 +31,6 @@ Note that I will also not add mods that derive really far from vanilla UX, such 
 * [No Annoying Settings](https://www.curseforge.com/minecraft/mc-mods/no-annoying-settings) [(why?)](https://github.com/Madis0/fabulously-optimized/issues/29) - changes some default settings for any modpack
 * [RecipeUnlocker](https://github.com/gbl/RecipeUnlocker) [(why?)](https://github.com/Madis0/fabulously-optimized/issues/33) - unlocks all crafting recipes on any world/server
 * [Augmented Autojump](https://www.curseforge.com/minecraft/mc-mods/augmented-autojump) [(why?)](https://github.com/Madis0/fabulously-optimized/issues/56) - makes autojump a bit smarter
+* [MiniHUD](https://www.curseforge.com/minecraft/mc-mods/minihud) [(why?)](https://github.com/Madis0/fabulously-optimized/issues/31) - adds textual information, hover overlays and a lot more
 
 If you're looking for mods that used to be in the modpack but are now removed, [see the changelog](https://github.com/Madis0/fabulously-optimized/blob/main/CHANGELOG.md).

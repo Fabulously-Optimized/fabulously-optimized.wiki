@@ -32,5 +32,8 @@ Note that I will also not add mods that derive really far from vanilla UX, such 
 * [RecipeUnlocker](https://github.com/gbl/RecipeUnlocker) [(why?)](https://github.com/Madis0/fabulously-optimized/issues/33) - unlocks all crafting recipes on any world/server
 * [Augmented Autojump](https://www.curseforge.com/minecraft/mc-mods/augmented-autojump) [(why?)](https://github.com/Madis0/fabulously-optimized/issues/56) - makes autojump a bit smarter
 * [MiniHUD](https://www.curseforge.com/minecraft/mc-mods/minihud) [(why?)](https://github.com/Madis0/fabulously-optimized/issues/31) - adds textual information, hover overlays and a lot more
+* [Item Scroller](https://www.curseforge.com/minecraft/mc-mods/item-scroller) (out of scope) - adds hotkeys for item management
+* [Litematica](https://www.curseforge.com/minecraft/mc-mods/litematica) (out of scope) - manages schematics
+* [Tweakeroo](https://www.curseforge.com/minecraft/mc-mods/tweakeroo) (out of scope) - adds some tweaks
 
 If you're looking for mods that used to be in the modpack but are now removed, [see the changelog](https://github.com/Madis0/fabulously-optimized/blob/main/CHANGELOG.md).

@@ -13,7 +13,7 @@ Fabulously Optimized includes all of them and more!
 
 ## Parity
 
-Note that parity with Optifine is not perfect just yet. While we have great performance, added graphics options and dynamic lights for example, we still don't have "better grass", connected textures or shaders. For that, [Indium mod](https://github.com/comp500/Indium) is planned as soon as feasible.
+Note that parity with Optifine is not perfect just yet. While we have great performance, added graphics options and dynamic lights for example, we still don't have "better grass", connected textures or Optifine-like shaders. For that, [I am tracking a list of mods to include as soon as feasible](https://github.com/Madis0/fabulously-optimized/issues?q=is:issue%20is:open%20label:parity).
 
 Otherwise, there are [a few options for shaders](https://github.com/Madis0/fabulously-optimized/wiki/Getting-shaders) now as well.
 

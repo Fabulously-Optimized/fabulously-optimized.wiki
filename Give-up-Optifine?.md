@@ -17,4 +17,4 @@ Note that parity with Optifine is not perfect just yet. While we have great perf
 
 Otherwise, there are [a few options for shaders](https://github.com/Madis0/fabulously-optimized/wiki/Getting-shaders) now as well.
 
-See also: [A list of Fabric mods for Optifine features](https://gist.github.com/LambdAurora/1f6a4a99af374ce500f250c6b42e8754) (FO has many of those)
+See also: [A list of Fabric mods for Optifine features](https://gist.github.com/LambdAurora/1f6a4a99af374ce500f250c6b42e8754), a list that inspired FO in the first place

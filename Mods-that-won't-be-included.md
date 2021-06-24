@@ -13,6 +13,7 @@ Note that I will also not add mods that derive really far from vanilla UX, such 
 * [Overworld Two](https://www.curseforge.com/minecraft/mc-mods/overworld-two) [(why?)](https://github.com/Madis0/fabulously-optimized/issues/44) - adds faster vanilla-like world generation
 * [Fade In Chunks](https://www.curseforge.com/minecraft/mc-mods/fade-in-chunks) [(why?)](https://github.com/Madis0/fabulously-optimized/issues/49) - adds Bedrock-style chunk loading
 * [DashLoader](https://www.curseforge.com/minecraft/mc-mods/dashloader) [(why?)](https://github.com/Madis0/fabulously-optimized/issues/48) - makes game startup faster
+* [Cull Particles Fabric](https://www.curseforge.com/minecraft/mc-mods/cull-particles-fabric) [(why?)](https://github.com/Madis0/fabulously-optimized/issues/58) - stops rendering of particles you can't see
 
 ### Pretty
 

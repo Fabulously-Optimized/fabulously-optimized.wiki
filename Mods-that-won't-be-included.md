@@ -14,7 +14,7 @@ Note that I will also not add mods that derive really far from vanilla UX, such 
 * [Fade In Chunks](https://www.curseforge.com/minecraft/mc-mods/fade-in-chunks) [(why?)](https://github.com/Madis0/fabulously-optimized/issues/49) - adds Bedrock-style chunk loading
 * [DashLoader](https://www.curseforge.com/minecraft/mc-mods/dashloader) [(why?)](https://github.com/Madis0/fabulously-optimized/issues/48) - makes game startup faster
 * [Cull Particles Fabric](https://www.curseforge.com/minecraft/mc-mods/cull-particles-fabric) [(why?)](https://github.com/Madis0/fabulously-optimized/issues/58) - stops rendering of particles you can't see
-* [Fat Experience Orbs](https://www.curseforge.com/minecraft/mc-mods/fat-experience-orbs) [(why?)](https://github.com/Madis0/fabulously-optimized/issues/71#issuecomment-864748974)
+* [Fat Experience Orbs](https://www.curseforge.com/minecraft/mc-mods/fat-experience-orbs) [(why?)](https://github.com/Madis0/fabulously-optimized/issues/71#issuecomment-864748974) - combines multiple experience orbs into one in singleplayer
 
 ### Pretty
 
@@ -37,5 +37,6 @@ Note that I will also not add mods that derive really far from vanilla UX, such 
 * [Item Scroller](https://www.curseforge.com/minecraft/mc-mods/item-scroller) (out of scope) - adds hotkeys for item management
 * [Litematica](https://www.curseforge.com/minecraft/mc-mods/litematica) (out of scope) - manages schematics
 * [Tweakeroo](https://www.curseforge.com/minecraft/mc-mods/tweakeroo) (out of scope) - adds some tweaks
+* [Carpet](https://www.curseforge.com/minecraft/mc-mods/carpet) [(why?)](https://github.com/Madis0/fabulously-optimized/issues/79) - adds new features to redstone and more
 
 If you're looking for mods that used to be in the modpack but are now removed, [see the changelog](https://github.com/Madis0/fabulously-optimized/blob/main/CHANGELOG.md).

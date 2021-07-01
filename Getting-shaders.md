@@ -1,8 +1,21 @@
-Unfortunately, Fabulously Optimized does not allow for simple Optifine-compatible shader pack installation just yet. 
+## Minecraft 1.17.x/Fabulously Optimized 2.x.x
 
-However, [there is work going on for it in the form of Iris](https://github.com/IrisShaders/Iris#current-state). If you are a developer or know what "compiling" means, feel free to check it out!
+Optifine shaders are now supported in the form of Iris!
 
-Otherwise there are a few options you can try now: 
+While you _could_ download [any Optifine-compatible shader](https://www.curseforge.com/minecraft/customization/configuration?filter-sort=5) and use it in FO, [Iris recommends these ones](https://github.com/IrisShaders/Iris#what-shader-packs-can-i-use-right-now) for best support at the moment.
+
+The installation is simple:
+
+1. Open Minecraft with Fabulously Optimized installed
+2. Open Options... -> Video Settings... -> Shader Packs...
+3. Download any Optifine-compatible shader pack, [recommended ones are here](https://github.com/IrisShaders/Iris#what-shader-packs-can-i-use-right-now)
+4. Drag the ZIP file into the shader pack screen
+5. Select the shader, make sure Shaders is set to enabled and click Apply
+6. The shader has been applied! If you run into any problems with shaders, [please report them here](https://github.com/IrisShaders/Iris/issues).
+
+## Minecraft 1.16.x/Fabulously Optimized 1.x.x
+
+Unfortunately, Fabulously Optimized did not have simple Optifine-compatible shader support in Minecraft 1.16. However, there are still some different kind of shaders that work, see the videos below:
 
 1. [Canvas Renderer mod](https://www.curseforge.com/minecraft/mc-mods/canvas-renderer) + [Lumi Lights resource pack](https://spiralhalo.github.io) (you must remove Sodium though!)
 

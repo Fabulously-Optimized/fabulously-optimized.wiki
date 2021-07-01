@@ -20,7 +20,7 @@ The same way you would install any other MultiMC modpack - download the zip and 
 * Because the developer is planning to make an installer using the same system for the vanilla launcher as well, which I definitely want for FO
 * Because it was suggested for FO previously, where an user wanted to upgrade without needing to have a separate profile
 
-### What happens if Minecraft updates?
+### What happens if a new version of Minecraft is released?
 
 That's the time when you'll have to download a new version of the MultiMC pack, because packwiz cannot edit the pack itself just yet.
 

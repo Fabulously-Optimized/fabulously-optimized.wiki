@@ -14,6 +14,12 @@ The same way you would install any other MultiMC modpack - download the zip and 
 * It is still experimental and may have unexpected issues or variances from the normal packs I distribute (Curseforge and MultiMC)
 * It may not actually [support the mod developers via downloads](https://support.curseforge.com/en/support/solutions/articles/9000197898-rewards-program-terms-of-service#1.-Description-of-Rewards-Program) so I'd prefer if only a limited amount of technical users use it.
 
+### So why did you make this at all?
+
+* Because MultiMC doesn't have this yet, see their issues [#2640](https://github.com/MultiMC/MultiMC5/issues/2640) and [#3037](https://github.com/MultiMC/MultiMC5/issues/3057)
+* Because the developer is planning to make an installer for the vanilla launcher as well, which I definitely want for FO
+* Because it was suggested for FO previously, where an user wanted to upgrade without needing to have a separate profile
+
 ### What happens if Minecraft updates?
 
 That's the time when you'll have to download a new version of the MultiMC pack, because packwiz cannot edit the pack itself just yet.

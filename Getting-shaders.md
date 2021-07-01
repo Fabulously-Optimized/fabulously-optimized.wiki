@@ -13,6 +13,8 @@ The installation is simple:
 5. Select the shader, make sure Shaders is set to enabled and click Apply
 6. The shader has been applied! If you run into any problems with shaders, [please report them here](https://github.com/IrisShaders/Iris/issues).
 
+[![Iris Shaders](https://img.youtube.com/vi/7ov0vx76BsA/0.jpg)](https://youtu.be/7ov0vx76BsA?t=868)
+
 ## Minecraft 1.16.x/Fabulously Optimized 1.x.x
 
 Unfortunately, Fabulously Optimized did not have simple Optifine-compatible shader support in Minecraft 1.16. However, there are still some different kind of shaders that work, see the videos below:

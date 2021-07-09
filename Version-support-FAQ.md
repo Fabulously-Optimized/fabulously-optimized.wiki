@@ -1,9 +1,49 @@
-Fabulously Optimized supports only [Fabric](https://fabricmc.net) mods and only the latest stable version of [Minecraft: Java Edition](https://www.minecraft.net/en-us/store/minecraft-java-edition).
+# Versions
 
-## Tips
+### How often does Fabulously Optimized receive updates?
 
-* [Forge](https://files.minecraftforge.net) does not have the same capabilities for optimization as Fabric does, so that version of the modpack is not planned. 
-* Older versions of the game (such as 1.8 and 1.12) have many bugs and performance issues on their own, I don't see a point in fixing things that are already fixed in later versions.
-* Snapshots are cool, but are released too fast for me and the mods to keep up with. Maybe someday I could do some testing builds of the pack if I find an automated way to do it...
-* To keep it simple, I only show the latest version of the pack for every Minecraft version on Curseforge. (Github lists all versions starting with 1.7.0)
-* If you want to play on older servers, download [multiconnect](https://www.curseforge.com/minecraft/mc-mods/multiconnect) or [ViaFabric](https://www.curseforge.com/minecraft/mc-mods/multiconnect) (or both, for even better compatibility) alongside the pack and choose the version you want to play in the game's server list.
+That depends on my time, Mojang releases, Curseforge support (when versions appear in launcher), mod updates, mod additions... there are a lot of factors. I do try to push out a release as soon as possible when Minecraft or some of the more important mods update though.
+
+### What versions do you support?
+
+I support the latest modpack version and the latest stable Minecraft version, other versions are listed just for your convenience. To make it even simpler, I only keep one modpack version per Minecraft version visible on Curseforge.
+
+### What if I want to play on an older Minecraft version?
+
+Then your best bet is adding [multiconnect](https://www.curseforge.com/minecraft/mc-mods/multiconnect), [ViaFabric](https://www.curseforge.com/minecraft/mc-mods/viafabric) or both to your modpack profile [(instructions are here)](https://github.com/Madis0/fabulously-optimized/wiki/Adding-more-mods). See also [why I can't add it for everyone just yet.](https://github.com/Madis0/fabulously-optimized/issues/15)
+
+# Other platforms
+
+### Will you support Minecraft snapshots?
+
+No, they are released too fast for me and the modders to keep up with. Also they are not supported on Curseforge Launcher.
+
+### Will you make a [Forge](https://files.minecraftforge.net/) modpack?
+
+No. Forge is slower to update and run and it doesn't have the same capabilities for optimization as Fabric. 
+
+### Can I use Forge mods in this modpack?
+
+No, but [there are many equivalents anyway](https://github.com/Madis0/fabulously-optimized/wiki/Version-support-FAQ). There is also work going on to make Forge mods work on Fabric though, if you're a developer [you can check it out](https://patchworkmc.net).
+
+### Will you make a [Quilt](https://quiltmc.org) modpack?
+
+Too early to tell, that likely depends on how many Fabric modders will start using that exclusively.
+
+### Can I use Quilt mods in this modpack?
+
+"Probably not. Quilt mods will eventually have their own metadata format which will likely not be compatible with Fabric." [Source](https://quiltmc.org/faq/)
+
+# Distribution
+
+### Will you ever support Minecraft launcher (vanilla) properly?
+
+Yes, this is planned as soon as packwiz adds support for it!
+
+### Will you publish the modpack to Modrinth?
+
+[Probably](https://github.com/Madis0/fabulously-optimized/issues/63), though I hope it won't make updating difficult for me.
+
+### How does the auto-updating MultiMC pack work?
+
+[See this page.](https://github.com/Madis0/fabulously-optimized/wiki/Auto-updating-MultiMC-pack)

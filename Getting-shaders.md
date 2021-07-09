@@ -1,4 +1,4 @@
-## Minecraft 1.17.x/Fabulously Optimized 2.0.x
+## Minecraft 1.17/Fabulously Optimized 2.0.0
 
 Optifine shaders are now supported using [Iris](https://www.curseforge.com/minecraft/mc-mods/irisshaders)!
 

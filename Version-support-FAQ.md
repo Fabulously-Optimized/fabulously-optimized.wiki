@@ -16,7 +16,7 @@ Then your best bet is adding [multiconnect](https://www.curseforge.com/minecraft
 
 ### Will you support Minecraft snapshots?
 
-No, they are released too fast for me and the modders to keep up with. Also they are not supported on Curseforge Launcher.
+No, they are not supported on Curseforge Launcher and are released too fast for me and the modders to keep up with.
 
 ### Will you make a [Forge](https://files.minecraftforge.net/) modpack?
 

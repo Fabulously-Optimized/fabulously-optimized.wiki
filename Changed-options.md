@@ -21,6 +21,7 @@ Starting with version 2.0, Fabulously Optimized will change some default options
 |-|-|-|-|-|
 | Vanilla: Save Hotbar Activator | Saves your hotbar if this key and a number key are held | c | none | This key is more often used for zoom |
 | WI Zoom: Zoom | Zooms the view when the key is held | v | c | This key is more often used for zoom |
+| AntiGhost: Reveal ghost blocks | Asks the server to send blocks around you in order to un-glitch you | g | none | Accidental presses and holding can cause issues, use **/ghost** instead |
 | Iris: Reload Shaders | Reloads the applied shaders | r | none | Can be set manually if needed |
 | Iris: Shaderpack Selection Screen | Opens the shader selection screen | o | none | Can be set manually if needed |
 | Iris: Toggle Shaders | Disables or enables shaders | k | none | Can be set manually if needed |

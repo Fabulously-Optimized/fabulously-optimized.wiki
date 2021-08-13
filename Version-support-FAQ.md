@@ -10,7 +10,7 @@ I support the latest modpack version and the latest stable Minecraft version, ot
 
 ### What if I want to play on an older Minecraft version?
 
-Then your best bet is adding [multiconnect](https://www.curseforge.com/minecraft/mc-mods/multiconnect), [ViaFabric](https://www.curseforge.com/minecraft/mc-mods/viafabric) or both to your modpack profile [(instructions are here)](https://github.com/Madis0/fabulously-optimized/wiki/Adding-more-mods). See also [why I can't add it for everyone just yet.](https://github.com/Madis0/fabulously-optimized/issues/15)
+Then your best bet is adding [multiconnect](https://www.curseforge.com/minecraft/mc-mods/multiconnect), [ViaFabric](https://www.curseforge.com/minecraft/mc-mods/viafabric) or both to your modpack profile [(instructions are here)](https://github.com/Madis0/fabulously-optimized/wiki/Adding-more-mods). See also [why I can't add it for everyone just yet.](https://github.com/Madis0/fabulously-optimized/issues/15#issuecomment-786175477)
 
 # Other platforms
 

@@ -24,7 +24,7 @@ No. Forge is slower to update and run and it doesn't have the same capabilities 
 
 ### Can I use Forge mods in this modpack?
 
-No, but [there are many equivalents anyway](https://github.com/Madis0/fabulously-optimized/wiki/Version-support-FAQ). There is also work going on to make Forge mods work on Fabric though, if you're a developer [you can check it out](https://patchworkmc.net).
+No, but [there are many equivalents anyway](https://gist.github.com/TrueCP6/4853f15015b210fd3b1e210e9e485f83). There is also work going on to make Forge mods work on Fabric though, if you're a developer [you can check it out](https://patchworkmc.net).
 
 ### Will you make a [Quilt](https://quiltmc.org) modpack?
 

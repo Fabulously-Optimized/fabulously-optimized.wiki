@@ -15,7 +15,7 @@ This tutorial is with an assumption that you have the pack already installed and
 
 1. Go to My Modpacks, right click on Fabulously Optimized, click Open Folder
 1. Open [CurseForge mods page, set Game Version to Fabric](https://www.curseforge.com/minecraft/mc-mods?filter-game-version=2020709689:7499)
-1. Choose any mod you want, and go to its Files page
+1. Choose any mod you want and go to its Files page
 1. Make sure you download the latest version that is compatible with Fabric and your Minecraft version
 1. Once downloaded, copy the JAR file to the pack's "mods" folder.
 1. Run the game by clicking Play. You should now have the new mod(s) installed!
@@ -31,7 +31,7 @@ This tutorial is with an assumption that you have the pack already installed and
 
 1. Click Instance Folder, inside it open "mods".
 1. Open [CurseForge mods page, set Game Version to Fabric](https://www.curseforge.com/minecraft/mc-mods?filter-game-version=2020709689:7499)
-1. Choose any mod you want, and go to its Files page
+1. Choose any mod you want and go to its Files page
 1. Make sure you download the latest version that is compatible with Fabric and your Minecraft version
 1. Once downloaded, copy the JAR file to the pack's "mods" folder.
 1. Run the game as usual. You should now have the new mod(s) installed!
@@ -40,7 +40,7 @@ This tutorial is with an assumption that you have the pack already installed and
 
 1. Open the pack's folder by clicking the folder icon, inside it open "mods".
 1. Open [CurseForge mods page, set Game Version to Fabric](https://www.curseforge.com/minecraft/mc-mods?filter-game-version=2020709689:7499)
-1. Choose any mod you want, and go to its Files page
+1. Choose any mod you want and go to its Files page
 1. Make sure you download the latest version that is compatible with Fabric and your Minecraft version
 1. Once downloaded, copy the JAR file to the pack's "mods" folder.
 1. Run the game as usual. You should now have the new mod(s) installed!

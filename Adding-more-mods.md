@@ -2,15 +2,23 @@ While I only intend to add mods that fit vanilla style, you are free to add any 
 
 This tutorial is with an assumption that you have the pack already installed and launcher opened. [If you don't, see these instructions.](https://github.com/Madis0/fabulously-optimized/wiki/Install-instructions)
 
-### CurseForge Launcher
+### CurseForge Launcher (Minecraft 1.17.x/FO 2.x.x)
 
 1. Go to My Modpacks, click on Fabulously Optimized
 1. Click on the three dots, select Profile Options
 1. Check "Allow content management for this profile", click Done
-1. Click Add More Content, set "Filter by" to Fabric
+1. Click Add More Content
 1. Choose any mod you want and click Install. You can manage them later under Installed Mods tab
 1. Run the game by clicking Play. You should now have the new mod(s) installed!
- 
+
+### CurseForge Launcher (Minecraft 1.16.x/FO 1.x.x)
+
+1. Go to My Modpacks, right click on Fabulously Optimized, click Open Folder
+1. Open [CurseForge mods page, set Game Version to Fabric](https://www.curseforge.com/minecraft/mc-mods?filter-game-version=2020709689:7499)
+1. Choose any mod you want, and go to its Files page
+1. Make sure you download the latest version that is compatible with Fabric and your Minecraft version
+1. Once downloaded, copy the JAR file to the pack's "mods" folder.
+1. Run the game by clicking Play. You should now have the new mod(s) installed!
 
 ### GDLauncher:
 

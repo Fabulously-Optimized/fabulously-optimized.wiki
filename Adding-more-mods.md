@@ -4,6 +4,7 @@ This tutorial is with an assumption that you have the pack already installed and
 
 ### CurseForge Launcher (Minecraft 1.17.x/FO 2.x.x)
 
+1. Open CurseForge Launcher
 1. Go to My Modpacks, click on Fabulously Optimized
 1. Click on the three dots, select Profile Options
 1. Check "Allow content management for this profile", click Done
@@ -13,6 +14,7 @@ This tutorial is with an assumption that you have the pack already installed and
 
 ### CurseForge Launcher (Minecraft 1.16.x/FO 1.x.x)
 
+1. Open CurseForge Launcher
 1. Go to My Modpacks, right click on Fabulously Optimized, click Open Folder
 1. Open [CurseForge mods page, set Game Version to Fabric](https://www.curseforge.com/minecraft/mc-mods?filter-game-version=2020709689:7499)
 1. Choose any mod you want and go to its Files page
@@ -22,6 +24,7 @@ This tutorial is with an assumption that you have the pack already installed and
 
 ### GDLauncher:
 
+1. Open GDLauncher
 1. Right click Fabulously Optimized, click on Manage
 1. Select Mods and Add Mod
 1. Choose any mod you want (make sure it is for Fabric) and click Download
@@ -29,7 +32,8 @@ This tutorial is with an assumption that you have the pack already installed and
  
 ### MultiMC
 
-1. Click Instance Folder, inside it open "mods".
+1. Open MultiMC
+1. Click on Fabulously Optimized, then Instance Folder
 1. Open [CurseForge mods page, set Game Version to Fabric](https://www.curseforge.com/minecraft/mc-mods?filter-game-version=2020709689:7499)
 1. Choose any mod you want and go to its Files page
 1. Make sure you download the latest version that is compatible with Fabric and your Minecraft version
@@ -38,7 +42,8 @@ This tutorial is with an assumption that you have the pack already installed and
  
 ### Minecraft Launcher (vanilla)
 
-1. Open the pack's folder by clicking the folder icon, inside it open "mods".
+1. Open Minecraft Launcher, click on Installations
+1. Click the folder icon on the profile you've created for the pack (could be named Fabric)
 1. Open [CurseForge mods page, set Game Version to Fabric](https://www.curseforge.com/minecraft/mc-mods?filter-game-version=2020709689:7499)
 1. Choose any mod you want and go to its Files page
 1. Make sure you download the latest version that is compatible with Fabric and your Minecraft version

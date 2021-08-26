@@ -10,7 +10,7 @@
 
 ### GDLauncher
 1. Click + on bottom left corner
-1. Select Twitch tab
+1. Select Curseforge tab
 1. Search for "Fabulously Optimized"
 1. Click Download Latest
 1. Click the arrow on the bottom right

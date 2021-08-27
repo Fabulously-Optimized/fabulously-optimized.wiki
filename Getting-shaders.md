@@ -33,8 +33,4 @@ Unfortunately, Fabulously Optimized did not have simple Optifine-compatible shad
 
 4. Sildur's [Fabulous Shaders resource pack](https://sildurs-shaders.github.io/downloads/) [(configuring instructions)](https://sildurs-shaders.github.io/install/#fabulous)
 
-[![Sildur's Fabulous Shaders](https://img.youtube.com/vi/1bsCeF4YRsE/0.jpg)](https://youtu.be/1bsCeF4YRsE?t=40)
-
 5. [Depth Shaders resource pack](https://github.com/onnowhere/depth_shaders/releases)
-
-[![Depth Shaders](https://img.youtube.com/vi/Xw5Wm2DRpb0/0.jpg)](https://youtu.be/Xw5Wm2DRpb0?t=39)

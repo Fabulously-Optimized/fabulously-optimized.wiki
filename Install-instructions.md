@@ -8,6 +8,11 @@
 2. Download the latest MultiMC ZIP 
 3. Drag it to MultiMC window.
 
+### MultiMC (auto-update)
+1. Go to [readme](https://github.com/Madis0/fabulously-optimized#fabulously-optimized)
+2. Download the latest MultiMC (auto-update) ZIP 
+3. Drag it to MultiMC window.
+
 ### GDLauncher
 1. Click + on bottom left corner
 1. Select Curseforge tab

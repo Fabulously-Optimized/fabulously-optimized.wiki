@@ -29,3 +29,5 @@
 1. Copy config and mods folders to your .minecraft folder, if asked - replace the files
 1. Launch the Fabric profile
 1. If you now see "Fabulously Optimized" in the right bottom corner, you're done!
+
+Also, a simple installer for vanilla launcher is coming soon!

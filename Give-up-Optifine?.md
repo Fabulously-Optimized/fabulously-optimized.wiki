@@ -13,8 +13,10 @@ Fabulously Optimized includes all of them and more!
 
 ## Parity
 
-Note that parity with Optifine is not perfect just yet. While we have great performance, added graphics options and dynamic lights for example, we still don't have "better grass", connected textures or dynamic mob textures. For that, [I am tracking a list of mods to include as soon as feasible](https://github.com/Madis0/fabulously-optimized/issues?q=is:issue%20is:open%20label:parity).
+Parity with Optifine is an ongoing process. To see what's available now, check the mod list on the readme.
 
-For shaders, [see this wiki page](https://github.com/Madis0/fabulously-optimized/wiki/Getting-shaders).
+If you're interested in what's coming, [see this list](https://github.com/Madis0/fabulously-optimized/issues?q=is:issue%20is:open%20label:parity).
+
+Shaders **are** available, [see this wiki page](https://github.com/Madis0/fabulously-optimized/wiki/Getting-shaders).
 
 See also: [A list of Fabric mods for Optifine features](https://gist.github.com/LambdAurora/1f6a4a99af374ce500f250c6b42e8754), a list that inspired me to create FO in the first place.

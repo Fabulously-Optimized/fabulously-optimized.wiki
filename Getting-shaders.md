@@ -35,4 +35,4 @@ Unfortunately, Fabulously Optimized did not have simple Optifine-compatible shad
 
 5. [Depth Shaders resource pack](https://github.com/onnowhere/depth_shaders/releases)
 
-Note: if you really want to, you can install [Iris](https://www.curseforge.com/minecraft/mc-mods/irisshaders) to 1.16 as well. Just be sure to remove Sodium (Iris includes a compatible one) and [use these instructions](https://github.com/Madis0/fabulously-optimized/wiki/Adding-more-mods#curseforge-launcher-minecraft-116xfo-1xx). As I work on 1.17.x now, no support is provided if you do install it in 1.16.x.
+Note: if you really want to, you can install [Iris](https://www.curseforge.com/minecraft/mc-mods/irisshaders) to 1.16 as well. Just be sure to remove Sodium (Iris includes a compatible one) and [use these instructions](https://github.com/Madis0/fabulously-optimized/wiki/Adding-more-mods#curseforge-launcher-minecraft-116xfo-1xx). For best performance, I recommend upgrading to 1.17.x as soon as possible though.

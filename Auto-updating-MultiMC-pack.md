@@ -22,9 +22,7 @@ The same way you would install any other MultiMC modpack - download the zip and 
 
 ### What happens if a new version of Minecraft is released?
 
-That's the time when you'll have to download a new version of the MultiMC pack, because packwiz cannot edit the pack itself just yet. Or you could just update the Minecraft/Fabric versions on the pack manually. 
-
-Eventually I might consider keeping the latest mods per MC version available, but for now FO 2.1.x is in beta anyways 🤷
+That's the time when you'll have to download a new version of the MultiMC pack, because packwiz cannot edit the pack itself just yet.
 
 ### Can I ignore some of the mods?
 

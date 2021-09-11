@@ -37,5 +37,8 @@ Note that I will also not add mods that derive really far from vanilla UX, such 
 * [Litematica](https://www.curseforge.com/minecraft/mc-mods/litematica) (out of scope) - manages schematics
 * [Tweakeroo](https://www.curseforge.com/minecraft/mc-mods/tweakeroo) (out of scope) - adds some tweaks
 * [Carpet](https://www.curseforge.com/minecraft/mc-mods/carpet) [(why?)](https://github.com/Madis0/fabulously-optimized/issues/79) - adds new features to redstone and more
+* [EditSign](https://www.curseforge.com/minecraft/mc-mods/edit-sign) [(why?)](https://github.com/Madis0/fabulously-optimized/issues/121) - makes signs editable on singleplayer
+* [ASH - Another Simple HUD](https://www.curseforge.com/minecraft/mc-mods/ash-another-simple-hud) [(why?)](https://github.com/Madis0/fabulously-optimized/issues/120) - Adds a FPS count, coordinate and compass HUD.
+* [Boat Item View](https://www.curseforge.com/minecraft/mc-mods/boat-item-view) [(why?)](https://github.com/Madis0/fabulously-optimized/issues/54) - allows the player to see the item held in their hand while riding in a boat
 
 If you're looking for mods that used to be in the modpack but are now removed, [see the changelog](https://github.com/Madis0/fabulously-optimized/blob/main/CHANGELOG.md).

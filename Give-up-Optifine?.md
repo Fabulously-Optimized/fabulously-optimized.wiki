@@ -14,6 +14,7 @@ Here is the list of Optifine features that are supported in this modpack:
 * _Custom Items - soon_
 * Custom Colors - [Colormatic](https://www.curseforge.com/minecraft/mc-mods/colormatic)
 * Toggles for animations, particles etc. - [Sodium Extra](https://www.curseforge.com/minecraft/mc-mods/sodium-extra)
+* HD Fonts - support in vanilla since 1.13, some resourcepacks that provide it [are available on my profile](https://www.curseforge.com/members/robotkoer/projects)
 * HD Screenshots - [Fabrishot](https://www.curseforge.com/minecraft/mc-mods/fabrishot)
 * Fix for transparent gaps in items - [Item Model Fix](https://www.curseforge.com/minecraft/mc-mods/item-model-fix)
 

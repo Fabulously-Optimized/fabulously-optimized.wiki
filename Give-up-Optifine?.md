@@ -10,6 +10,7 @@ Here is the list of features that are supported in this modpack, ordered by Opti
 * Smart Trees - [Cull Leaves](https://www.curseforge.com/minecraft/mc-mods/cull-leaves)
 * Dynamic Lights - [LambDynamicLights](https://www.curseforge.com/minecraft/mc-mods/lambdynamiclights)
 * Custom Entities - [Custom Entity Models](https://www.curseforge.com/minecraft/mc-mods/custom-entity-models-cem)
+* _Custom Items - soon_
 * Custom Colors - [Colormatic](https://www.curseforge.com/minecraft/mc-mods/colormatic)
 * Toggles for animations, particles etc. - [Sodium Extra](https://www.curseforge.com/minecraft/mc-mods/sodium-extra)
 * HD Screenshots - [Fabrishot](https://www.curseforge.com/minecraft/mc-mods/fabrishot)

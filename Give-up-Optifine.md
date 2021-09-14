@@ -8,7 +8,7 @@ Here is the list of Optifine features that are supported in this modpack:
 * Zoom - [WI Zoom](https://www.curseforge.com/minecraft/mc-mods/wi-zoom)
 * _Connected Textures - soon_
 * Better Grass/Snow - [LambdaBetterGrass](https://www.curseforge.com/minecraft/mc-mods/irisshaders)
-* Smart Trees - [Cull Leaves](https://www.curseforge.com/minecraft/mc-mods/cull-leaves)
+* Better Trees - [Cull Leaves](https://www.curseforge.com/minecraft/mc-mods/cull-leaves)
 * Dynamic Lights - [LambDynamicLights](https://www.curseforge.com/minecraft/mc-mods/lambdynamiclights)
 * Custom Entities - [Custom Entity Models](https://www.curseforge.com/minecraft/mc-mods/custom-entity-models-cem)
 * _Custom Items - soon_

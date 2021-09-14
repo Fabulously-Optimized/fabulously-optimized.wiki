@@ -1,17 +1,19 @@
-Some great benefits you'll get by giving up Optifine:
+One of the goals of Fabulously Optimized is to provide feature parity with [Optifine](https://optifine.net/home), in order to make it easier for users to transition away from it. 
+Here is the list of features that are supported in this modpack, ordered by Optifine's description:
 
-* **Sodium** doubles or triples your FPS, even more than Optifine
-* **Phosphor** makes the chunks load a lot faster, similar to Bedrock Edition
-* **Lithium** improves the overall performance of game physics and mobs
-* **Hydrogen** reduces the RAM usage of the game, even with many mods
-
-See the video below for some of those in action:
-
-[![CaffeineMC mods introduction](https://img.youtube.com/vi/LjqU_RqVcbU/0.jpg)](https://www.youtube.com/watch?v=LjqU_RqVcbU)
-
-Fabulously Optimized includes all of them and more!
-
-## Parity
+* Performance optimizations - [Sodium](https://www.curseforge.com/minecraft/mc-mods/sodium), [Lithium](https://www.curseforge.com/minecraft/mc-mods/lithium), [Hydrogen](https://modrinth.com/mod/hydrogen) [etc.](https://github.com/Madis0/fabulously-optimized#smooth)
+* Shaders - [Iris](https://www.curseforge.com/minecraft/mc-mods/irisshaders) ([tutorial](https://github.com/Madis0/fabulously-optimized/wiki/Getting-shaders))
+* Capes - [Fabric Capes](https://www.curseforge.com/minecraft/mc-mods/capes) ([tutorial](https://github.com/Madis0/fabulously-optimized/wiki/Free-cape))
+* Zoom - [WI Zoom](https://www.curseforge.com/minecraft/mc-mods/wi-zoom)
+* _Connected Textures - soon_
+* Better Grass/Snow - [LambdaBetterGrass](https://www.curseforge.com/minecraft/mc-mods/irisshaders)
+* Smart Trees - [Cull Leaves](https://www.curseforge.com/minecraft/mc-mods/cull-leaves)
+* Dynamic Lights - [LambDynamicLights](https://www.curseforge.com/minecraft/mc-mods/lambdynamiclights)
+* Custom Entities - [Custom Entity Models](https://www.curseforge.com/minecraft/mc-mods/custom-entity-models-cem)
+* Custom Colors - [Colormatic](https://www.curseforge.com/minecraft/mc-mods/colormatic)
+* Toggles for animations, particles etc. - [Sodium Extra](https://www.curseforge.com/minecraft/mc-mods/sodium-extra)
+* HD Screenshots - [Fabrishot](https://www.curseforge.com/minecraft/mc-mods/fabrishot)
+* Fix for transparent gaps in items - [Item Model Fix](https://www.curseforge.com/minecraft/mc-mods/item-model-fix)
 
 Parity with Optifine is an ongoing process. To see what's available now, check the mod list on the readme.
 

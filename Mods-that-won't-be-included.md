@@ -15,7 +15,7 @@ Note that I will also not add mods that derive really far from vanilla UX, such 
 * [DashLoader](https://www.curseforge.com/minecraft/mc-mods/dashloader) [(why?)](https://github.com/Madis0/fabulously-optimized/issues/48) - makes game startup faster
 * [Cull Particles Fabric](https://www.curseforge.com/minecraft/mc-mods/cull-particles-fabric) [(why?)](https://github.com/Madis0/fabulously-optimized/issues/58) - stops rendering of particles you can't see
 * [Fat Experience Orbs](https://www.curseforge.com/minecraft/mc-mods/fat-experience-orbs) [(why?)](https://github.com/Madis0/fabulously-optimized/issues/71#issuecomment-864748974) - combines multiple experience orbs into one in singleplayer
-* [Smooth Scrolling Everywhere](https://www.curseforge.com/minecraft/mc-mods/smooth-scrolling-everywhere-fabric) [(why?)](https://github.com/Madis0/fabulously-optimized/issues/116)
+* [Smooth Scrolling Everywhere](https://www.curseforge.com/minecraft/mc-mods/smooth-scrolling-everywhere-fabric) [(why?)](https://github.com/Madis0/fabulously-optimized/issues/116) - adds smooth scrolling to lists
 
 ### Pretty
 
@@ -24,7 +24,7 @@ Note that I will also not add mods that derive really far from vanilla UX, such 
 * [HUDTweaks](https://www.curseforge.com/minecraft/mc-mods/hudtweaks) [(why?)](https://github.com/Madis0/fabulously-optimized/issues/16) - makes the vanilla HUD customizable
 * [ResolutionControl+](https://www.curseforge.com/minecraft/mc-mods/resolutioncontrol) [(why?)](https://github.com/Madis0/fabulously-optimized/issues/20) - allows changing the scaling of the renderer, taking high-res screenshots
 * [Bobby](https://www.curseforge.com/minecraft/mc-mods/bobby) [(why?)](https://github.com/Madis0/fabulously-optimized/issues/46) - saves parts of multiplayer worlds to imitate longer render distance
-* [Chat Heads](https://github.com/Madis0/fabulously-optimized/issues/125) [(why?)](https://www.curseforge.com/minecraft/mc-mods/chat-heads)
+* [Chat Heads](https://github.com/Madis0/fabulously-optimized/issues/125) [(why?)](https://www.curseforge.com/minecraft/mc-mods/chat-heads) - adds heads to users' messages
 
 ### Functional
 

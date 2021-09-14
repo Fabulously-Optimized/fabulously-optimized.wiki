@@ -15,10 +15,6 @@ Here is the list of features that are supported in this modpack, ordered by Opti
 * HD Screenshots - [Fabrishot](https://www.curseforge.com/minecraft/mc-mods/fabrishot)
 * Fix for transparent gaps in items - [Item Model Fix](https://www.curseforge.com/minecraft/mc-mods/item-model-fix)
 
-Parity with Optifine is an ongoing process. To see what's available now, check the mod list on the readme.
+Parity with Optifine is an ongoing process. If you're interested in what's coming, [see this list](https://github.com/Madis0/fabulously-optimized/issues?q=is:issue%20is:open%20label:parity).
 
-If you're interested in what's coming, [see this list](https://github.com/Madis0/fabulously-optimized/issues?q=is:issue%20is:open%20label:parity).
-
-Shaders **are** available, [see this wiki page](https://github.com/Madis0/fabulously-optimized/wiki/Getting-shaders).
-
-See also: [A list of Fabric mods for Optifine features](https://gist.github.com/LambdAurora/1f6a4a99af374ce500f250c6b42e8754), a list that inspired me to create FO in the first place.
+_See also: [A list of Fabric mods for Optifine features](https://gist.github.com/LambdAurora/1f6a4a99af374ce500f250c6b42e8754), a list that inspired me to create this modpack in the first place._

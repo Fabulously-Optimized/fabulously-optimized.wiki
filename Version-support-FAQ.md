@@ -38,11 +38,11 @@ Too early to tell, that likely depends on how many Fabric modders will start usi
 
 ### Will you ever support Minecraft launcher (vanilla) properly?
 
-Yes, this is planned as soon as packwiz adds support for it!
+[Yes, this is planned](https://github.com/Madis0/fabulously-optimized/issues/110) as soon as packwiz adds support for it!
 
 ### Will you publish the modpack to Modrinth?
 
-[Probably](https://github.com/Madis0/fabulously-optimized/issues/63), though I hope it won't make updating difficult for me.
+[Yes, as soon as that becomes possible.](https://github.com/Madis0/fabulously-optimized/issues/63)
 
 ### How does the auto-updating MultiMC pack work?
 

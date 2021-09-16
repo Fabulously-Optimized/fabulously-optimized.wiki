@@ -2,6 +2,8 @@ List of mods that have been suggested but will not be included in this pack with
 
 Note that I will also not add mods that derive really far from vanilla UX, such as [Voxelmap](https://www.curseforge.com/minecraft/mc-mods/voxelmap) or [REI](https://www.curseforge.com/minecraft/mc-mods/roughly-enough-items). You can always [add them by yourself](https://github.com/Madis0/fabulously-optimized/wiki/Adding-more-mods) ;)
 
+**This list is no longer updated, [see here for an updated list](https://github.com/Madis0/fabulously-optimized/issues?q=is%3Aissue+is%3Aclosed+label%3Awontfix).**
+
 ### Smooth
 
 * [Krypton](https://www.curseforge.com/minecraft/mc-mods/krypton) [(why?)](https://github.com/Madis0/fabulously-optimized/issues/9) - improves "networking stack", so possibly world loading and multiplayer

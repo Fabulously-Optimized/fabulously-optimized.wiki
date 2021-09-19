@@ -1,21 +1,40 @@
 I support people using Minecraft in their language and would like to promote that in the modpack too. However, this is a _pack of mods_, so if you want to translate the pack, you must translate the mods.
 
-### Tutorial
+### Translating Mod Menu helper
+
+As of 2.2.0, Fabulously Optimized includes a resource pack "Mod Menu Helper" that shortly describes each mod's purpose and available options. By default it is in English, but I am open to accepting language translations, so simply follow this tutorial.
+
+1. In your Fabulously Optimized instance, go to resource packs menu, click _Open packs folder_
+2. Go to Mod Menu Helper -> assets -> minecraft -> lang
+3. Open en_us.json and copy its full text
+4. Create a new file in the format `language_country.json`, such as `et_ee.json`. [Language-country codes can be found here](https://minecraft.gamepedia.com/Language#Available_languages)
+5. Paste the text you copied and start translating the values **on the right**, e.g. in the example below you only replace the _Coolmod Options_ text:
+
+```
+"coolmod.config.title": "Coolmod Options",
+```
+
+6. Keep the text short and simple, you can add or remove words to make it fit better. 
+  * The lines **must be** fully visible in a maximised Full HD (1920×1080) screen.
+  * As you test, you can use F3+J to reload languages.
+7. If you're satisfied with your translation, copy the full text.
+8. [Click here](https://github.com/Madis0/fabulously-optimized/tree/main/Packwiz/1.17.1/resourcepacks/Mod Menu Helper/assets/minecraft/lang), then 
+
+### Translating mods
 
 1. [Check out the list of mods](https://github.com/Madis0/fabulously-optimized#included-mods)
 2. On every page, find the Issues or Source link at the top
 3. Read the readme, wiki and/or issues to see if there is already a translation platform. If yes, go there.
 4. If not, go to Code tab and browse the folders in order:
 `src` -> `main` -> `resources` -> `assets` -> `(mod's name)` -> `lang` -> `en_us.json`
-5. Open the file and copy it's full text
+5. Open the file and copy its full text
 6. Go back to `lang` folder, click Add file -> Create new file
-7. You'll fork the project and have a new file window open. Name the file as `language_country.json`, such as `et_ee.json`. [Language-country codes can be found here](https://minecraft.gamepedia.com/Language#Available_languages)
+7. You'll fork the project and have a new file window open. Name the file in the format `language_country.json`, such as `et_ee.json`. [Language-country codes can be found here](https://minecraft.gamepedia.com/Language#Available_languages)
 8. Paste the text you copied and start translating the values **on the right**, e.g. in the example below you only replace the _Coolmod Options_ text:
 
 ```
 "coolmod.config.title": "Coolmod Options",
 ```
-
 
 9. Save the file and create a pull request. If you're lucky, the mod author accepts it
 10. If the language has been accepted, wait for the mod author to update their mod on Curseforge

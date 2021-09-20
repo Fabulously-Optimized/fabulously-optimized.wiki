@@ -45,7 +45,7 @@ As of 2.2.0, Fabulously Optimized includes a resource pack "Mod Menu Helper" tha
 
 ### Notable mods to translate
 
-List of mods that contribute the most strings in the modpack, click to get to their English language file/translation platform.
+List of mods that contribute the most visible strings in the modpack, click to get to their English language file/translation platform.
 
 1. [Sodium Extra](https://github.com/FlashyReese/sodium-extra-fabric/blob/1.17.x/dev/src/main/resources/assets/sodium-extra/lang/en_us.json)
 1. ~~[Sodium](https://jellysquid.oneskyapp.com/collaboration/project?id=366422)~~ (localization currently on hiatus)

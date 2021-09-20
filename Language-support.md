@@ -42,3 +42,12 @@ As of 2.2.0, Fabulously Optimized includes a resource pack "Mod Menu Helper" tha
 9. Commit the file and create a pull request. If you're lucky, the mod author accepts it
 10. If the language has been accepted, wait for the mod author to update their mod on Curseforge
 11. Once the mod has been updated on Curseforge, simply wait for the next Fabulously Optimized update to see it :P
+
+### Notable mods to translate
+
+List of mods that contribute the most strings in the modpack, click to get to their English language file/translation platform.
+
+1. [Sodium Extra](https://github.com/FlashyReese/sodium-extra-fabric/blob/1.17.x/dev/src/main/resources/assets/sodium-extra/lang/en_us.json)
+1. ~~[Sodium](https://jellysquid.oneskyapp.com/collaboration/project?id=366422)~~ (localization currently on hiatus)
+1. [Iris Shaders](https://github.com/IrisShaders/Iris/blob/trunk/src/main/resources/assets/iris/lang/en_us.json)
+1. [Mod Menu](https://hosted.weblate.org/engage/fabric-modmenu/)

@@ -20,4 +20,4 @@ Here is the list of Optifine features that are supported in this modpack:
 
 Parity with Optifine is an ongoing process. If you're interested in what's coming, [see this list](https://github.com/Madis0/fabulously-optimized/issues?q=is:issue%20is:open%20label:parity).
 
-_See also: [A list of Fabric mods for Optifine features](https://gist.github.com/LambdAurora/1f6a4a99af374ce500f250c6b42e8754), a list that inspired me to create this modpack in the first place._
+_See also: [Recommended OptiFine alternatives on Fabric](https://gist.github.com/LambdAurora/1f6a4a99af374ce500f250c6b42e8754), a list that inspired me to create this modpack in the first place._

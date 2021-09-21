@@ -6,12 +6,12 @@ Here is the list of Optifine features that are supported in this modpack:
 * Shaders - [Iris](https://www.curseforge.com/minecraft/mc-mods/irisshaders) ([tutorial](https://github.com/Madis0/fabulously-optimized/wiki/Getting-shaders))
 * Capes - [Fabric Capes](https://www.curseforge.com/minecraft/mc-mods/capes) ([tutorial](https://github.com/Madis0/fabulously-optimized/wiki/Free-cape))
 * Zoom - [WI Zoom](https://www.curseforge.com/minecraft/mc-mods/wi-zoom)
-* _Connected Textures - soon_
 * Better Grass/Snow - [LambdaBetterGrass](https://www.curseforge.com/minecraft/mc-mods/irisshaders)
 * Better Trees - [Cull Leaves](https://www.curseforge.com/minecraft/mc-mods/cull-leaves)
 * Dynamic Lights - [LambDynamicLights](https://www.curseforge.com/minecraft/mc-mods/lambdynamiclights)
-* Custom Entities - [Custom Entity Models](https://www.curseforge.com/minecraft/mc-mods/custom-entity-models-cem)
+* _Connected Textures - soon_
 * _Custom Items - soon_
+* Custom Entities - [Custom Entity Models](https://www.curseforge.com/minecraft/mc-mods/custom-entity-models-cem)
 * Custom Colors - [Colormatic](https://www.curseforge.com/minecraft/mc-mods/colormatic)
 * Toggles for animations, particles etc. - [Sodium Extra](https://www.curseforge.com/minecraft/mc-mods/sodium-extra)
 * HD Fonts - support in vanilla since 1.13, some resourcepacks that provide it [are available on my profile](https://www.curseforge.com/members/robotkoer/projects)

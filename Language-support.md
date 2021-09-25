@@ -7,7 +7,7 @@ As of 2.2.0, Fabulously Optimized includes a resource pack "Mod Menu Helper" tha
 1. In your Fabulously Optimized instance, go to resource packs menu, click _Open packs folder_
 2. Go to Mod Menu Helper -> assets -> minecraft -> lang
 3. Open en_us.json and copy its full text
-4. Create a new file in the format `language_country.json`, such as `et_ee.json`. [Language-country codes can be found here](https://minecraft.gamepedia.com/Language#Available_languages)
+4. Create a new file in the format `locale_code.json`, such as `et_ee.json`. [Locale codes can be found here](https://minecraft.gamepedia.com/Language#Available_languages)
 5. Paste the text you copied and start translating the values **on the right**, e.g. in the example below you only replace the _Coolmod Options_ text:
 
 ```
@@ -32,7 +32,7 @@ As of 2.2.0, Fabulously Optimized includes a resource pack "Mod Menu Helper" tha
 `src` -> `main` -> `resources` -> `assets` -> `(mod's name)` -> `lang` -> `en_us.json`
 5. Open the file and copy its full text
 6. Go back to `lang` folder, click Add file -> Create new file
-7. You'll fork the project and have a new file window open. Name the file in the format `language_country.json`, such as `et_ee.json`. [Language-country codes can be found here](https://minecraft.gamepedia.com/Language#Available_languages)
+7. You'll fork the project and have a new file window open. Name the file in the format `locale_code.json`, such as `et_ee.json`. [Locale codes can be found here](https://minecraft.gamepedia.com/Language#Available_languages)
 8. Paste the text you copied and start translating the values **on the right**, e.g. in the example below you only replace the _Coolmod Options_ text:
 
 ```

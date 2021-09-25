@@ -16,7 +16,7 @@ As of 2.2.0, Fabulously Optimized includes a resource pack "Mod Menu Helper" tha
 
 6. Keep the text short and simple, you can add or remove words to make it fit better. 
   * Do not change the color format (paragraph sign), pencil emoji or newlines (\n)
-  * The lines **must be** fully visible in a maximised Full HD (1920×1080) screen.
+  * The lines **must be** fully visible in a maximised Full HD (1920×1080) screen using the default font. If your language uses the Unicode font by default, consider that instead.
   * As you test, you can use F3+J to reload languages.
 7. If you're satisfied with your translation, copy the full text.
 8. [Click here](https://github.com/Madis0/fabulously-optimized/tree/main/Packwiz/1.17.1/resourcepacks/Mod%20Menu%20Helper/assets/minecraft/lang), then Add file -> Create new file

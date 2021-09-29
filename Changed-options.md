@@ -7,7 +7,7 @@ Starting with version 2.0, Fabulously Optimized will change some default options
 | autoJump | Makes the player jump when approaching a 1-height block | true | false | In vanilla it is more annoying than useful, many people disable it |
 | snooperEnabled | Toggles [Snooper](https://minecraft.fandom.com/wiki/Snooper), a hardware analytics service.  The feature was removed in 1.13 but it still exists in options (and defaults to enabled) for some reason.  | true | false | Just in case, to improve privacy |
 | darkMojangStudiosBackground | Makes the splash screen black and white | false | true | Black background is less intrusive than red, partial Bedrock Edition parity |
-| gamma | Screen brightness | 0.0 | 0.5 | Better view at night and in dark caves, +50% compared to vanilla's Moody |
+| gamma | Screen brightness | 0.0 | 0.5 | Better view at night and in dark caves, +50% compared to vanilla's Moody, 1.18 parity |
 | guiScale | Size of the menu and interface elements | 0 | 3 | 3 is usable on all screens, 0 (Auto) can get too large on Full HD and larger screens |
 | resourcePacks | Adjusts which resource packs are enabled by default | [] | ["vanilla", "Fabric Mods", "lambdabettergrass/default", "continuity/default", "continuity/glass_pane_culling_fix", "cullleaves/smartleaves", "file/Mod Menu Helper"] | Enabled mods' default packs and FO-exclusive Mod Menu Helper
 | tutorialStep | The next step of [tutorial hints](https://minecraft.fandom.com/wiki/Tutorial_hints) | movement | none | If you know how to install a modpack, you probably don't need those tutorials anymore |

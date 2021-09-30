@@ -26,7 +26,8 @@
 1. Go to [Files](https://www.curseforge.com/minecraft/modpacks/fabulously-optimized/files)
 1. Download the latest MultiMC version of the pack
 1. Open the zip file, go to _Fabulously Optimized x.x.x_ > _.minecraft_
-1. Copy config and mods folders to your .minecraft folder, if asked - replace the files
+1. Copy all folders to your .minecraft folder, if asked - replace the files
+1. If you want [FO default settings](https://github.com/Madis0/fabulously-optimized/wiki/Changed-options) as well, delete `options.txt` (your vanilla options will be reset)
 1. Launch the Fabric profile
 1. If you now see "Fabulously Optimized" in the right bottom corner, you're done!
 

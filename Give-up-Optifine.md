@@ -9,8 +9,8 @@ Here is the list of Optifine features that are supported in this modpack:
 * Better Grass/Snow - [LambdaBetterGrass](https://www.curseforge.com/minecraft/mc-mods/irisshaders)
 * Better Trees - [Cull Leaves](https://www.curseforge.com/minecraft/mc-mods/cull-leaves)
 * Dynamic Lights - [LambDynamicLights](https://www.curseforge.com/minecraft/mc-mods/lambdynamiclights)
-* _Connected Textures - soon_
-* _Custom Items - soon_
+* Connected Textures - [Continuity](https://www.curseforge.com/minecraft/mc-mods/continuity)
+* Custom Items - [CIT Resewn](https://www.curseforge.com/minecraft/mc-mods/cit-resewn)
 * Custom Entities - [Custom Entity Models](https://www.curseforge.com/minecraft/mc-mods/custom-entity-models-cem)
 * Custom Colors - [Colormatic](https://www.curseforge.com/minecraft/mc-mods/colormatic)
 * Toggles for animations, particles etc. - [Sodium Extra](https://www.curseforge.com/minecraft/mc-mods/sodium-extra)

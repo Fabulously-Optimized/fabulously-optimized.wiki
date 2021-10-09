@@ -58,6 +58,7 @@ List of mods that contribute the most viewed strings in the modpack, click to ge
 1. [Fabric Capes](https://github.com/CaelTheColher/Capes/blob/master/src/main/resources/assets/capes/lang/en_us.json)
 1. [Continuity](https://github.com/PepperCode1/Continuity/blob/main/src/main/resources/assets/continuity/lang/en_us.json)
 1. [CIT Resewn](https://github.com/SHsuperCM/CITResewn/blob/main/src/main/resources/assets/citresewn/lang/en_us.json)
+1. [Colormatic](https://github.com/kvverti/colormatic/blob/master/src/main/resources/assets/colormatic/lang/en_us.json)
 1. [CEM](https://github.com/dorianpb/cem/blob/1.17/src/main/resources/assets/cem/lang/en_us.json)
 1. [Not Enough Crashes](https://github.com/natanfudge/Not-Enough-Crashes/blob/1.17/common/src/main/resources/assets/notenoughcrashes/lang/en_us.json)
 1. [Cloth Config](https://crowdin.com/project/cloth-config) (global strings in some settings menus)

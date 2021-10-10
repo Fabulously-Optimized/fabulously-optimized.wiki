@@ -7,3 +7,5 @@ I am aware that since Fabulously Optimized was created, several similar packs ha
 * **Familiarity** and parity - main priority is having parity with Optifine, but sometimes Forge, Bedrock Edition and snapshots are considered as well
 * **Availability** - I support Curseforge Launcher, MultiMC, GDLauncher and even Minecraft Launcher (vanilla), better vanilla support and Modrinth are coming in the future.
 * **Updates** - Fabulously Optimized is meant to work on the latest stable version of Minecraft: Java Edition using the best mods available for it.
+
+See also: [Version support FAQ](https://github.com/Fabulously-Optimized/fabulously-optimized/wiki/Version-support-FAQ)

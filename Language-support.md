@@ -5,7 +5,7 @@ I support people using Minecraft in their language and would like to promote tha
 As of 2.2.0, Fabulously Optimized includes a resource pack "Mod Menu Helper" that shortly describes each mod's purpose and available options. By default it is in English, but I am open to accepting language translations, so simply follow this tutorial.
 
 1. In your Fabulously Optimized instance, go to resource packs menu, click _Open Pack Folder_
-2. Go to Mod Menu Helper -> assets -> minecraft -> lang
+2. Extract Mod Menu Helper.zip to a folder, then go inside it -> assets -> minecraft -> lang
 3. Open en_us.json and copy its full text
 4. Create a new file in the format `locale_code.json`, such as `et_ee.json`. [Locale codes can be found here](https://minecraft.gamepedia.com/Language#Available_languages)
 5. Paste the text you copied and start translating the values **on the right**, e.g. in the example below you only replace the _Coolmod Options_ text:
@@ -19,7 +19,7 @@ As of 2.2.0, Fabulously Optimized includes a resource pack "Mod Menu Helper" tha
   * The lines **must be** fully visible in a maximised Full HD (1920×1080) screen using the default font. If your language uses the Unicode font by default, consider that instead.
   * As you test, you can use F3+J to reload languages.
 7. If you're satisfied with your translation, copy the full text.
-8. [Click here](https://github.com/Madis0/fabulously-optimized/tree/main/Packwiz/1.17.1/resourcepacks/Mod%20Menu%20Helper/assets/minecraft/lang), then Add file -> Create new file
+8. [Click here](https://github.com/Fabulously-Optimized/fabulously-optimized/tree/main/Packwiz/1.17.1/resourcepacks/Mod%20Menu%20Helper/assets/modmenu/lang), then Add file -> Create new file
 9. You'll fork the project and have a new file window open. Name the file the same way you did previously and paste the translation.
 10. Commit the file and create a pull request. If your translation is properly formatted and fits into the rows, I will accept it
 11. Wait for the next version for the modpack to see it in-game :P

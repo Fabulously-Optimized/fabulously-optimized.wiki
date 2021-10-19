@@ -14,7 +14,7 @@ Starting with version 2.0, Fabulously Optimized will change some default options
 | skipMultiplayerWarning | Whether to skip [the legal disclaimer](https://minecraft.fandom.com/wiki/File:Multiplayer_disclaimer.png) when opening the multiplayer screen | false | true | I expect my users to already know that the third party servers are not owned or monitored by Mojang Studios or Microsoft |
 | joinedFirstServer | Whether to display the hint for [Social Interactions](https://minecraft.fandom.com/wiki/Social_Interactions_screen) | false | true | I expect my users to already know that Social Interactions can be opened with P |
 
-¹ ["vanilla","Fabric Mods","lambdabettergrass/default","continuity/default","continuity/glass_pane_culling_fix","cullleaves/smartleaves","file/Mod Menu Helper"]
+¹ ["vanilla","Fabric Mods","lambdabettergrass/default","continuity/default","continuity/glass_pane_culling_fix","cullleaves/smartleaves","file/Mod Menu Helper.zip"]
 
 ## Keybinds
 

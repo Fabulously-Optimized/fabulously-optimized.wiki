@@ -2,7 +2,7 @@ Here's a quick FAQ about the auto-updating MultiMC pack.
 
 ### What is it?
 
-It is a normal MultiMC modpack that simply launches [packwiz](https://github.com/comp500/packwiz), a mod handling tool on every start. That means it will add and update any mods according to what I specify in [pack.toml](https://github.com/Madis0/fabulously-optimized/blob/main/Packwiz/index.toml) file.
+It is a normal MultiMC modpack that simply launches [packwiz](https://github.com/comp500/packwiz), a mod handling tool on every start. That means it will add and update any mods according to what I specify in the pack.toml file.
 
 ### How to install it?
 

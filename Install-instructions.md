@@ -23,7 +23,7 @@
 ### Minecraft Launcher (the vanilla) or any other launcher
 1. Download and install [Fabric Loader](https://fabricmc.net/use/) for the launcher you prefer
 1. [Open your Minecraft folder](https://help.minecraft.net/hc/en-us/articles/360035131551-Where-are-Minecraft-files-stored-)
-1. Go to [Files](https://www.curseforge.com/minecraft/modpacks/fabulously-optimized/files)
+1. Go to [Files](https://www.curseforge.com/minecraft/modpacks/fabulously-optimized/files) on Curseforge
 1. Download the latest MultiMC version of the pack
 1. Open the zip file, go to _Fabulously Optimized x.x.x_ > _.minecraft_
 1. Copy all folders to your .minecraft folder, if asked - replace the files

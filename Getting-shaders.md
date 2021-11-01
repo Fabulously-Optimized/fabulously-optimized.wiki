@@ -1,4 +1,4 @@
-## Minecraft 1.17.x/Fabulously Optimized 2.x.x
+## Optifine shaders
 
 Optifine shaders are now supported using [Iris](https://www.curseforge.com/minecraft/mc-mods/irisshaders)!
 
@@ -15,9 +15,9 @@ The installation is simple:
 
 [![Iris Shaders](https://img.youtube.com/vi/7ov0vx76BsA/0.jpg)](https://youtu.be/7ov0vx76BsA?t=868)
 
-## Minecraft 1.16.x/Fabulously Optimized 1.x.x
+## Fabulous shaders
 
-Unfortunately, Fabulously Optimized did not have simple Optifine-compatible shader support in Minecraft 1.16. However, there are still some different kind of shaders that work, see the videos below:
+If you want simpler shaders, you can also try the the ones that are supported natively in 1.16+ via enabling _Fabulous!_ graphics in settings.
 
 1. [Canvas Renderer mod](https://www.curseforge.com/minecraft/mc-mods/canvas-renderer) + [Lumi Lights resource pack](https://spiralhalo.github.io) (you must remove Sodium though!)
 
@@ -34,5 +34,3 @@ Unfortunately, Fabulously Optimized did not have simple Optifine-compatible shad
 4. Sildur's [Fabulous Shaders resource pack](https://sildurs-shaders.github.io/downloads/) [(configuring instructions)](https://sildurs-shaders.github.io/install/#fabulous)
 
 5. [Depth Shaders resource pack](https://github.com/onnowhere/depth_shaders/releases)
-
-Note: if you really want to, you can install [Iris](https://www.curseforge.com/minecraft/mc-mods/irisshaders) to 1.16 as well. Just be sure to remove Sodium (Iris includes a compatible one) and [use these instructions](https://github.com/Madis0/fabulously-optimized/wiki/Adding-more-mods#curseforge-launcher-minecraft-116xfo-1xx). For best performance, I recommend upgrading to 1.17.x as soon as possible though.

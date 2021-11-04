@@ -1,7 +1,11 @@
 ### CurseForge Launcher
 1. Go to [Files](https://www.curseforge.com/minecraft/modpacks/fabulously-optimized/files)
 1. Hit Install on the topmost version, accept the prompt if asked. 
-* Or search "Fabulously Optimized" within the launcher itself and click Install.
+
+Or with the launcher already open:
+1. Select Minecraft from the grid or sidebar
+1. Search "Fabulously Optimized"
+1. Click Install
 
 ### MultiMC
 1. Go to [Files](https://www.curseforge.com/minecraft/modpacks/fabulously-optimized/files)

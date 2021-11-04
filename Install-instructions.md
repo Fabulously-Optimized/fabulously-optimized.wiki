@@ -8,11 +8,15 @@ Or with the launcher already open:
 1. Click Install
 
 ### MultiMC
+For 1.17+, don't forget to [install Java 16 or later](https://adoptium.net)!
+
 1. Go to [Files](https://www.curseforge.com/minecraft/modpacks/fabulously-optimized/files)
 2. Download the latest MultiMC ZIP 
 3. Drag it to MultiMC window.
 
 ### MultiMC (auto-update)
+For 1.17+, don't forget to [install Java 16 or later](https://adoptium.net)!
+
 1. Go to [readme](https://github.com/Madis0/fabulously-optimized#fabulously-optimized)
 2. Download the latest MultiMC (auto-update) ZIP 
 3. Drag it to MultiMC window.

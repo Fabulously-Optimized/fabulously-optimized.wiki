@@ -5,39 +5,39 @@ This tutorial is with an assumption that you have the pack already installed and
 ### CurseForge Launcher
 
 1. Open CurseForge Launcher
-1. Go to My Modpacks, click on Fabulously Optimized
-1. Click on the three dots, select Profile Options
-1. Check "Allow content management for this profile", click Done
-1. Click Add More Content
+1. Go to `My Modpacks`, click on Fabulously Optimized
+1. Click on the three dots, select `Profile Options`
+1. Check "Allow content management for this profile", click `Done`
+1. Click `Add More Content`
 1. Choose any mod you want and click Install. You can manage them later under Installed Mods tab
-1. Run the game by clicking Play. You should now have the new mod(s) installed!
+1. Run the game by clicking `Play`. You should now have the new mod(s) installed!
 
 **Note: you must disable "Allow content management for this profile" in order to update the modpack.**
 
 ### GDLauncher:
 
 1. Open GDLauncher
-1. Right click Fabulously Optimized, click on Manage
-1. Select Mods and Add Mod
-1. Choose any mod you want (make sure it is for Fabric) and click Download
+1. Right click Fabulously Optimized, click on `Manage`
+1. Select `Mods` and `Add Mod`
+1. Choose any mod you want (make sure it is for Fabric) and click `Download`
 1. Close the sub-window and click on Fabulously Optimized to run the game. You should now have the new mod(s) installed!
  
 ### MultiMC
 
 1. Open MultiMC
-1. Click on Fabulously Optimized, then Instance Folder
+1. Click on Fabulously Optimized, then `Instance Folder`
 1. Open [CurseForge mods page, set Game Version to Fabric](https://www.curseforge.com/minecraft/mc-mods?filter-game-version=2020709689:7499)
-1. Choose any mod you want and go to its Files page
+1. Choose any mod you want and go to its _Files_ page
 1. Make sure you download the latest version that is compatible with Fabric and your Minecraft version
 1. Once downloaded, copy the JAR file to the pack's "mods" folder.
 1. Run the game as usual. You should now have the new mod(s) installed!
  
 ### Minecraft Launcher (vanilla)
 
-1. Open Minecraft Launcher, click on Installations
+1. Open Minecraft Launcher, click on `Installations`
 1. Click the folder icon on the profile you've created for the pack (could be named Fabric)
 1. Open [CurseForge mods page, set Game Version to Fabric](https://www.curseforge.com/minecraft/mc-mods?filter-game-version=2020709689:7499)
-1. Choose any mod you want and go to its Files page
+1. Choose any mod you want and go to its _Files_ page
 1. Make sure you download the latest version that is compatible with Fabric and your Minecraft version
 1. Once downloaded, copy the JAR file to the pack's "mods" folder.
 1. Run the game as usual. You should now have the new mod(s) installed!

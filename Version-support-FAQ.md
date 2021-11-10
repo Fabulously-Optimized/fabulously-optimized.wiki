@@ -6,11 +6,11 @@ That depends on my time, Mojang releases, Curseforge support (when versions appe
 
 ### What versions do you support?
 
-I support the latest modpack version and the latest stable Minecraft version, other versions are listed just for your convenience. To make it even simpler, I only keep one modpack version per Minecraft version visible on Curseforge.
+I support the latest stable modpack version, latest development modpack version (if any) and the latest stable Minecraft version, other versions are listed just for your convenience. To make it even simpler, I only keep one modpack version per Minecraft version visible on Curseforge.
 
 ### What if I want to play on an older Minecraft version?
 
-Then your best bet is adding [multiconnect](https://www.curseforge.com/minecraft/mc-mods/multiconnect), [ViaFabric](https://www.curseforge.com/minecraft/mc-mods/viafabric) or both to your modpack profile [(instructions are here)](https://github.com/Madis0/fabulously-optimized/wiki/Adding-more-mods). See also [why I can't add it for everyone just yet.](https://github.com/Madis0/fabulously-optimized/issues/15#issuecomment-786175477)
+See the [Curseforge page](https://www.curseforge.com/minecraft/modpacks/fabulously-optimized/files) for the latest versions per each Minecraft version. If you need to use Minecraft 1.15 or older, your best bet is adding [multiconnect](https://www.curseforge.com/minecraft/mc-mods/multiconnect), [ViaFabric](https://www.curseforge.com/minecraft/mc-mods/viafabric) or both to your modpack profile [(instructions are here)](https://github.com/Madis0/fabulously-optimized/wiki/Adding-more-mods). See also [why I can't add it for everyone just yet.](https://github.com/Madis0/fabulously-optimized/issues/15#issuecomment-786175477)
 
 # Other platforms
 

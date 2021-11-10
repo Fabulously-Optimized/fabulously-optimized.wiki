@@ -18,7 +18,7 @@ For 1.17+, don't forget to [install Java 16 or later](https://adoptium.net)!
 ### MultiMC (auto-update)
 For 1.17+, don't forget to [install Java 16 or later](https://adoptium.net)!
 
-1. Go to [readme](https://github.com/Madis0/fabulously-optimized#fabulously-optimized), click "Alternative downloads"
+1. Go to [readme](https://github.com/Fabulously-Optimized/fabulously-optimized#downloads), click "Alternative downloads"
 2. Click the version number you need in the MultiMC (auto-update) section  
 3. Drag the ZIP-archive to MultiMC window
 

@@ -29,11 +29,11 @@ For 1.17+, don't forget to [install Java 16 or later](https://adoptium.net)!
 1. Click `Download Latest`
 1. Click ➡️ on the bottom right
 
-### Minecraft Launcher (the vanilla) or any other launcher
+### Minecraft Launcher (the vanilla)
 For macOS or Linux [you need Java](https://adoptium.net) to run the Fabric installer.
 
-1. Download and install [Fabric Loader](https://fabricmc.net/use/) for the launcher you prefer
-1. [Open your Minecraft folder](https://help.minecraft.net/hc/en-us/articles/360035131551-Where-are-Minecraft-files-stored-)
+1. Download and install [Fabric Loader](https://fabricmc.net/use/) (choose EXE for Windows and JAR for others)
+1. Open Minecraft Launcher, click `Installations` and then click 📂 on the Fabric installation
 1. Go to [Files](https://www.curseforge.com/minecraft/modpacks/fabulously-optimized/files) on Curseforge
 1. Click `Download` the latest _MultiMC_ version of the pack
 1. Open the zip file, go to _Fabulously Optimized x.x.x_ > _.minecraft_

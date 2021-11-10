@@ -12,6 +12,8 @@ This tutorial is with an assumption that you have the pack already installed and
 1. Choose any mod you want and click Install. You can manage them later under Installed Mods tab
 1. Run the game by clicking Play. You should now have the new mod(s) installed!
 
+**Note: you must disable "Allow content management for this profile" in order to update the modpack.**
+
 ### GDLauncher:
 
 1. Open GDLauncher

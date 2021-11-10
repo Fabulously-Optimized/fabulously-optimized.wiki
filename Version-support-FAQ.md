@@ -12,9 +12,9 @@ I support the latest stable modpack version and latest development modpack versi
 
 No, they are not supported on Curseforge Launcher and are released too fast for me and the modders to keep up with.
 
-### Will you support older versions than the latest?
+### What if I want to play on an older Minecraft version?
 
-No, but see the [Curseforge page](https://www.curseforge.com/minecraft/modpacks/fabulously-optimized/files) for the existing latest versions per each Minecraft version. 
+See the [Curseforge page](https://www.curseforge.com/minecraft/modpacks/fabulously-optimized/files) for the existing latest versions per each Minecraft version. 
 
 If you need to use Minecraft 1.15 or older, your best bet is adding [multiconnect](https://www.curseforge.com/minecraft/mc-mods/multiconnect), [ViaFabric](https://www.curseforge.com/minecraft/mc-mods/viafabric) or both to your modpack profile [(instructions are here)](https://github.com/Madis0/fabulously-optimized/wiki/Adding-more-mods). See also [why I can't add it for everyone just yet.](https://github.com/Madis0/fabulously-optimized/issues/15#issuecomment-786175477)
 

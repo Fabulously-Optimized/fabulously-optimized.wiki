@@ -30,6 +30,8 @@ For 1.17+, don't forget to [install Java 16 or later](https://adoptium.net)!
 1. Click ➡️ on the bottom right
 
 ### Minecraft Launcher (the vanilla) or any other launcher
+For macOS or Linux [you need Java](https://adoptium.net) to run the Fabric installer.
+
 1. Download and install [Fabric Loader](https://fabricmc.net/use/) for the launcher you prefer
 1. [Open your Minecraft folder](https://help.minecraft.net/hc/en-us/articles/360035131551-Where-are-Minecraft-files-stored-)
 1. Go to [Files](https://www.curseforge.com/minecraft/modpacks/fabulously-optimized/files) on Curseforge

@@ -7,10 +7,10 @@ While you _could_ download [any Optifine-compatible shader](https://www.cursefor
 The installation is simple:
 
 1. Open Minecraft with Fabulously Optimized installed
-2. Open Options... -> Video Settings... -> Shader Packs...
+2. Open `Options...` -> `Video Settings...` -> `Shader Packs...`
 3. Download any Optifine-compatible shader pack, [recommended ones are here](https://github.com/IrisShaders/Iris#what-shader-packs-can-i-use-right-now)
 4. Drag the ZIP file into the shader pack screen
-5. Select the shader, make sure Shaders is set to enabled and click Apply
+5. Select the shader, make sure _Shaders_ is set to enabled and click `Apply`
 6. The shader has been applied! If you run into any problems with shaders, [please report them here](https://github.com/IrisShaders/Iris/issues).
 
 [![Iris Shaders](https://img.youtube.com/vi/7ov0vx76BsA/0.jpg)](https://youtu.be/7ov0vx76BsA?t=868)

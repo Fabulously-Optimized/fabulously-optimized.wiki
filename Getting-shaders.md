@@ -19,18 +19,22 @@ The installation is simple:
 
 If you want simpler shaders, you can also try the the ones that are supported natively in 1.16+ via enabling _Fabulous!_ graphics in settings.
 
-1. [Canvas Renderer mod](https://www.curseforge.com/minecraft/mc-mods/canvas-renderer) + [Lumi Lights resource pack](https://spiralhalo.github.io) (you must remove Sodium though!)
-
-[![Lumi Lights](https://img.youtube.com/vi/P_160odtr50/0.jpg)](https://youtu.be/P_160odtr50)
-
-2. [Fabulousity shader resource pack](https://github.com/ScottoMotto/Fabulousity#fabulousity)
+1. [Fabulousity shader resource pack](https://github.com/ScottoMotto/Fabulousity#fabulousity)
 
 [![Fabulousity shader](https://img.youtube.com/vi/luzgOwKt6_c/0.jpg)](https://youtu.be/luzgOwKt6_c?t=126)
 
-3. [Basic Shaders for Vanilla 1.16 resource pack](https://github.com/bradleyq/mc_vanilla_shaders#basic-shaders-for-vanilla-116)
+2. [Basic Shaders for Vanilla 1.16 resource pack](https://github.com/bradleyq/mc_vanilla_shaders#basic-shaders-for-vanilla-116)
 
 [![Basic Shaders for Vanilla 1.16](https://img.youtube.com/vi/dRnlaRx3zBY/0.jpg)](https://youtu.be/dRnlaRx3zBY?t=24)
 
-4. Sildur's [Fabulous Shaders resource pack](https://sildurs-shaders.github.io/downloads/) [(configuring instructions)](https://sildurs-shaders.github.io/install/#fabulous)
+3. Sildur's [Fabulous Shaders resource pack](https://sildurs-shaders.github.io/downloads/) [(configuring instructions)](https://sildurs-shaders.github.io/install/#fabulous)
 
-5. [Depth Shaders resource pack](https://github.com/onnowhere/depth_shaders/releases)
+4. [Depth Shaders resource pack](https://github.com/onnowhere/depth_shaders/releases)
+
+## Canvas shaders
+
+[Canvas Renderer](https://www.curseforge.com/minecraft/mc-mods/canvas-renderer) is a mod that provides a new type of shaders that may be better optimized for powerful computers. If you install it, make sure to remove Iris as they do not work together.
+
+1. [Lumi Lights resource pack](https://spiralhalo.github.io)
+
+[![Lumi Lights](https://img.youtube.com/vi/P_160odtr50/0.jpg)](https://youtu.be/P_160odtr50)

@@ -13,6 +13,8 @@ The installation is simple:
 5. Select the shader, make sure _Shaders_ is set to enabled and click `Apply`
 6. The shader has been applied! If you run into any problems with shaders, [please report them here](https://github.com/IrisShaders/Iris/issues).
 
+**Note: you currently cannot configure the shader settings.** More info in [#139](https://github.com/Fabulously-Optimized/fabulously-optimized/issues/139)
+
 [![Iris Shaders](https://img.youtube.com/vi/7ov0vx76BsA/0.jpg)](https://youtu.be/7ov0vx76BsA?t=868)
 
 ## Fabulous shaders

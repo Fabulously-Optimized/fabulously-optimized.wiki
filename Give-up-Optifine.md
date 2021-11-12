@@ -21,7 +21,7 @@ Here is the list of Optifine features that are supported in this modpack:
 
 Additionally, you can enjoy:
 
-* better overall performance
+* [better overall performance](https://github.com/Fabulously-Optimized/fabulously-optimized#smooth)
 * better mod compatibility
 * easy installation for various launchers
 * some extra features Optifine does not provide

@@ -23,8 +23,8 @@ Additionally, you can enjoy:
 
 * [better overall performance](https://github.com/Fabulously-Optimized/fabulously-optimized#smooth)
 * better mod compatibility
-* easy installation for various launchers
-* some extra features Optifine does not provide
+* [easy installation](https://github.com/Fabulously-Optimized/fabulously-optimized#downloads) for various launchers
+* [some extra features](https://github.com/Fabulously-Optimized/fabulously-optimized#included-mods) Optifine does not provide
 
 Parity with Optifine is an ongoing process. If you're interested in what's coming, [see this list](https://github.com/Madis0/fabulously-optimized/issues?q=is:issue%20is:open%20label:parity).
 

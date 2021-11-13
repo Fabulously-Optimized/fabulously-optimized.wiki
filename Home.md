@@ -10,4 +10,4 @@ You can help by [❤️ Supporting the pack](https://github.com/Fabulously-Optim
 
 More info about [🆕 Version support](https://github.com/Fabulously-Optimized/fabulously-optimized/wiki/Version-support-FAQ) | [🎛️ Changed options](https://github.com/Fabulously-Optimized/fabulously-optimized/wiki/Changed-options) | [🙅 Mods that won't be added](https://github.com/Fabulously-Optimized/fabulously-optimized/wiki/Mods-that-won't-be-included) | [🔃 MultiMC (auto-update)](https://github.com/Fabulously-Optimized/fabulously-optimized/wiki/Auto-updating-MultiMC-pack)
 
-Couldn't find the answer? [Chat with us on Discord!](https://discord.gg/yxaXtaQqdB)
+Couldn't find the answer? [💬 Chat with us on Discord!](https://discord.gg/yxaXtaQqdB)

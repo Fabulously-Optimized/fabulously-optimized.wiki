@@ -25,9 +25,9 @@ Because the pack is using YOSBR, the options will only change if you do not have
 | Vanilla: Save Hotbar Activator | Saves your hotbar if this key and a number key are held | c | none | This key is more often used for zoom |
 | WI Zoom: Zoom | Zooms the view when the key is held | v | c | This key is more often used for zoom |
 | AntiGhost: Reveal ghost blocks | Asks the server to send blocks around you in order to un-glitch you | g | none | Accidental presses and holding can cause issues, use **/ghost** instead |
-| Iris: Reload Shaders | Reloads the applied shaders | r | none | Can be set manually if needed |
-| Iris: Shaderpack Selection Screen | Opens the shader selection screen | o | none | Can be set manually if needed |
-| Iris: Toggle Shaders | Disables or enables shaders | k | none | Can be set manually if needed |
+| Iris: Reload Shaders | Reloads the applied shaders | r | none | Not needed for most players |
+| Iris: Shaderpack Selection Screen | Opens the shader selection screen | o | none | Not needed for most players |
+| Iris: Toggle Shaders | Disables or enables shaders | k | none | Not needed for most players |
 
 The changed mod settings can be found on the repo at [.../yosbr/1.17.1/config](https://github.com/Madis0/fabulously-optimized/tree/main/Packwiz/1.17.1/config).
 

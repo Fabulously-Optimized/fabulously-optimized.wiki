@@ -1,4 +1,4 @@
-Starting with version 2.0, Fabulously Optimized will change some default options of Minecraft to improve the gameplay. Because the pack is using YOSBR, the options will only change if you do not have `options.txt` or mod-specific files in `config` folder already, e.g. by using a clean profile.
+Fabulously Optimized changes some default options of Minecraft to improve your gameplay. Because the pack is using YOSBR, most options will only change if you do not have `options.txt` or mod-specific files in `config` folder already, e.g. by using a clean profile. That also means you can freely upgrade the pack without losing your settings!
 
 ## Options
 

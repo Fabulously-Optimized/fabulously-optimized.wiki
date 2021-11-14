@@ -15,7 +15,11 @@ The installation is simple:
 
 **Note: you currently cannot configure the shader settings.** More info in [#139](https://github.com/Fabulously-Optimized/fabulously-optimized/issues/139)
 
-[![Iris Shaders](https://img.youtube.com/vi/7ov0vx76BsA/0.jpg)](https://youtu.be/7ov0vx76BsA?t=868)
+[![Iris Shaders](https://img.youtube.com/vi/NxByV5aejEc/0.jpg)](https://youtu.be/NxByV5aejEc?t=344)
+
+Overview of shaders that are compatible with Iris:
+
+[![Shaders that are compatible with Iris](https://img.youtube.com/vi/8j6gUbM-Yl8/0.jpg)](https://youtu.be/8j6gUbM-Yl8?t=51)
 
 ## Fabulous shaders
 

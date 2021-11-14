@@ -22,7 +22,8 @@
 1. If everything looks right, delete the old version
 
 ### MultiMC (auto-update)
-Simply run the existing version and it will update.
+1. Run the existing version, wait for the progress bar to fill up
+1. Check the version difference in the bottom right corner.
 
 ### GDLauncher
 1. Right click the _Fabulously Optimized_ instance

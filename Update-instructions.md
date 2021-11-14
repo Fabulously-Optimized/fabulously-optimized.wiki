@@ -33,8 +33,8 @@ To update the Fabric Loader (some mods require it):
 1. Click the instance
 1. Click `Edit Instance`
 1. On Minecraft, select the Fabric Loader, click `Remove`
-1. Click Install Fabric, click OK
-1. Close the window, you can now play the game.
+1. Click `Install Fabric`, click `OK`
+1. `Close` the window, you can now play the game.
 
 If there is a new Minecraft version:
 

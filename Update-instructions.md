@@ -38,7 +38,6 @@ If there is a new Minecraft version:
 
 1. Go to [readme](https://github.com/Fabulously-Optimized/fabulously-optimized#downloads), click "Alternative downloads"
 2. Click the version number you need in the MultiMC (auto-update) section  
-3. Drag the ZIP-archive to MultiMC window
 1. Drag the ZIP-archive to MultiMC window
 1. Click that version, then `Instance folder`
 1. Click the previous version, then `Instance folder`

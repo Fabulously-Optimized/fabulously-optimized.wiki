@@ -22,8 +22,34 @@
 1. If everything looks right, delete the old version
 
 ### MultiMC (auto-update)
+In most cases:
 1. Run the existing version, wait for the progress bar to fill up
 1. Check the version difference in the bottom right corner.
+
+To update the Fabric Loader (some mods require it):
+
+1. Click the instance
+1. Click `Edit Instance`
+1. On Minecraft, select the Fabric Loader, click `Remove`
+1. Click Install Fabric, click OK
+1. Close the window, you can now play the game.
+
+If there is a new Minecraft version:
+
+1. Go to [readme](https://github.com/Fabulously-Optimized/fabulously-optimized#downloads), click "Alternative downloads"
+2. Click the version number you need in the MultiMC (auto-update) section  
+3. Drag the ZIP-archive to MultiMC window
+1. Drag the ZIP-archive to MultiMC window
+1. Click that version, then `Instance folder`
+1. Click the previous version, then `Instance folder`
+1. Copy the important files and folders over:
+   * `saves` for your local worlds
+   * `resourcepacks`, if you use any (do not copy the _Mod Menu Helper_ though)
+   * `screenshots`
+   * `servers.dat` for your multiplayer servers
+   * `options.txt`, if you want to keep your vanilla option changes
+1. Close the folders and run the new version
+1. If everything looks right, delete the old version
 
 ### GDLauncher
 1. Right click the _Fabulously Optimized_ instance

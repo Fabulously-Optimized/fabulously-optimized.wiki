@@ -9,6 +9,4 @@ Fabulously Optimized supports capes from Mojang, OptiFine, MinecraftCapes mod, L
 1. Look at your cape! Everyone with Fabulously Optimized or MinecraftCapes mod installed will see it.
 
 ### Video instructions
-The video is relevant up to 3:00, the rest does not apply for this modpack.
-
 [![Introductions for getting a free cape](https://img.youtube.com/vi/xeJoaxJcM9w/0.jpg)](https://youtu.be/xeJoaxJcM9w?t=442)

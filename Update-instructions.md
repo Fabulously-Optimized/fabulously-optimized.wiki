@@ -3,7 +3,8 @@
 1. On My Modpacks, click _Fabulously Optimized_
 1. Click `⫶`, then `⇅ Versions`
 1. The version list with changelog pops up, with the latest version selected - click OK.
-1. Modpack will now update. After updating you can run it and check the version difference in the bottom right corner.
+1. Modpack will now update. 
+1. After updating you can run it and check the version difference in the bottom right corner.
 
 ### MultiMC
 1. Go to [Files](https://www.curseforge.com/minecraft/modpacks/fabulously-optimized/files)
@@ -29,7 +30,8 @@ Simply run the existing version and it will update.
 1. Select `Modpack` from the right
 1. Click `Select a version` and choose the topmost option
 1. Click `Switch Version`
-1. Modpack will now update. After updating you can run it and check the version difference in the bottom right corner.
+1. Modpack will now update.
+1. After updating you can run it and check the version difference in the bottom right corner.
 
 ### Minecraft Launcher (the vanilla)
 Currently the only way to update is to "reinstall" the pack.

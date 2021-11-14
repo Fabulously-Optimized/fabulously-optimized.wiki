@@ -12,11 +12,11 @@
 1. Click that version, then `Instance folder`
 1. Click the previous version, then `Instance folder`
 1. Copy the important files and folders over:
-* `saves` for your local worlds
-* `resourcepacks`, if you use any
-* `screenshots`
-* `servers.dat` for your multiplayer servers
-* `options.txt`, if you want to keep your vanilla option changes
+   * `saves` for your local worlds
+   * `resourcepacks`, if you use any
+   * `screenshots`
+   * `servers.dat` for your multiplayer servers
+   * `options.txt`, if you want to keep your vanilla option changes
 1. Close the folders and run the new version
 1. If everything looks right, delete the old version
 

@@ -1,10 +1,9 @@
 ### CurseForge Launcher
 1. Select _Minecraft_ from the grid or sidebar
-1. On My Modpacks, click "Fabulously Optimized"
-1. Click `⫶`, then `⇅`
+1. On My Modpacks, click _Fabulously Optimized_
+1. Click `⫶`, then `⇅ Versions`
 1. The version list with changelog pops up, with the latest version selected - click OK.
-1. Modpack will now update. After that's done, click Play
-1. Confirm it has updated on the bottom right corner. 
+1. Modpack will now update. After updating you can run it and check the version difference in the bottom right corner.
 
 ### MultiMC
 1. Go to [Files](https://www.curseforge.com/minecraft/modpacks/fabulously-optimized/files)
@@ -13,25 +12,24 @@
 1. Click that version, then `Instance folder`
 1. Click the previous version, then `Instance folder`
 1. Copy the important files and folders over:
-
 * `saves` for your local worlds
 * `resourcepacks`, if you use any
 * `screenshots`
 * `servers.dat` for your multiplayer servers
+* `options.txt`, if you want to keep your vanilla option changes
+1. Close the folders and run the new version
+1. If everything looks right, delete the old version
 
 ### MultiMC (auto-update)
-For 1.17+, don't forget to [install Java 16 or later](https://adoptium.net)!
-
-1. Go to [readme](https://github.com/Fabulously-Optimized/fabulously-optimized#downloads), click "Alternative downloads"
-2. Click the version number you need in the MultiMC (auto-update) section  
-3. Drag the ZIP-archive to MultiMC window
+Simply run the existing version and it will update.
 
 ### GDLauncher
-1. Click ➕ on bottom left corner
-1. Select `CurseForge` tab
-1. Search for "Fabulously Optimized"
-1. Click `Download Latest`
-1. Click ➡️ on the bottom right
+1. Right click the _Fabulously Optimized_ instance
+1. Select `🔧 Manage`
+1. Select `Modpack` from the right
+1. Click `Select a version` and choose the topmost option
+1. Click `Switch Version`
+1. Modpack will now update. After updating you can run it and check the version difference in the bottom right corner.
 
 ### Minecraft Launcher (the vanilla)
 Currently the only way to update is to "reinstall" the pack.
@@ -44,4 +42,4 @@ Currently the only way to update is to "reinstall" the pack.
 1. Copy all folders to your .minecraft folder, if asked - replace the files
 1. If you want [FO default settings](https://github.com/Madis0/fabulously-optimized/wiki/Changed-options) as well, delete `options.txt` (your vanilla options will be reset)
 1. Launch the installed Fabric profile
-1. If you now see "Fabulously Optimized" in the right bottom corner, you're done!
+1. If you now see "Fabulously Optimized" in the right bottom corner and its version number is newer than before, you're done!

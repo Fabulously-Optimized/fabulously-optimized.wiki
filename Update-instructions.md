@@ -1,7 +1,7 @@
 ### CurseForge Launcher
 1. Select _Minecraft_ from the grid or sidebar
 1. On My Modpacks, click _Fabulously Optimized_
-1. Click `⫶`, then `⇅ Versions`
+1. Click `⫶`, then `⇅ Versions`. Note: if you have "Allow content management for this profile" enabled, you need to disable that first from Modpack Settings.
 1. The version list with changelog pops up, with the latest version selected - click OK.
 1. Modpack will now update. 
 1. After updating you can run it and check the version difference in the bottom right corner.

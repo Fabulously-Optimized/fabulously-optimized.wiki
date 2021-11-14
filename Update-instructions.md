@@ -1,7 +1,9 @@
 ### CurseForge Launcher
 1. Select _Minecraft_ from the grid or sidebar
 1. On My Modpacks, right click _Fabulously Optimized_, then `⇄ Change Version`
-   * Don't see that option? Left click _Fabulously Optimized_ -> `⫶` -> `Profile Options` -> uncheck "Allow content management for this profile" -> `Continue` -> try again. You can re-enable content management after the update.
+   * Don't see that option? 
+Left click _Fabulously Optimized_ -> `⫶` -> `Profile Options` -> uncheck "Allow content management for this profile" -> `Continue` -> try again. 
+You can re-enable content management after the update.
 1. Select the topmost version, then `Continue`.
 1. Modpack will now update. 
 1. After updating you can run it and check the version difference in the bottom right corner.
@@ -10,8 +12,8 @@
 1. Go to [Files](https://www.curseforge.com/minecraft/modpacks/fabulously-optimized/files)
 1. Click `Download` on the latest _MultiMC_ version
 1. Drag the ZIP-archive to MultiMC window
-1. Click that version, then `Instance folder`
-1. Click the previous version, then `Instance folder`
+1. Click that version, then `Minecraft Folder`
+1. Click the previous version, then `Minecraft Folder`
 1. Copy the important files and folders over:
    * `saves` for your local worlds
    * `resourcepacks`, if you use any (do not copy the _Mod Menu Helper_ though)
@@ -39,8 +41,8 @@ If there is a new Minecraft version:
 1. Go to [readme](https://github.com/Fabulously-Optimized/fabulously-optimized#downloads), click "Alternative downloads"
 2. Click the version number you need in the MultiMC (auto-update) section  
 1. Drag the ZIP-archive to MultiMC window
-1. Click that version, then `Instance folder`
-1. Click the previous version, then `Instance folder`
+1. Click that version, then `Minecraft Folder`
+1. Click the previous version, then `Minecraft Folder`
 1. Copy the important files and folders over:
    * `saves` for your local worlds
    * `resourcepacks`, if you use any (do not copy the _Mod Menu Helper_ though)

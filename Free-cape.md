@@ -11,4 +11,4 @@ Fabulously Optimized supports capes from Mojang, OptiFine, MinecraftCapes mod, L
 ### Video instructions
 The video is relevant up to 3:00, the rest does not apply for this modpack.
 
-[![Introductions for getting a free cape](https://img.youtube.com/vi/qJ9mr7NtLpo/0.jpg)](https://www.youtube.com/watch?v=qJ9mr7NtLpo)
+[![Introductions for getting a free cape](https://img.youtube.com/vi/xeJoaxJcM9w/0.jpg)](https://youtu.be/xeJoaxJcM9w?t=442)

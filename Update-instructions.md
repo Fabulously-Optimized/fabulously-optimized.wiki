@@ -14,7 +14,7 @@
 1. Click the previous version, then `Instance folder`
 1. Copy the important files and folders over:
    * `saves` for your local worlds
-   * `resourcepacks`, if you use any
+   * `resourcepacks`, if you use any (do not copy the _Mod Menu Helper_ though)
    * `screenshots`
    * `servers.dat` for your multiplayer servers
    * `options.txt`, if you want to keep your vanilla option changes

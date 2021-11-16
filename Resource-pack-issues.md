@@ -33,7 +33,9 @@ Some versions of FO include these mods instead. For chests:
 
 For beds:
 
+1. Close the game
 1. Remove or disable the Better Beds mod from your launcher.
+1. Start the game and see if it is fixed.
 
 ## Custom items
 _Also known as "custom item textures" or CIT._

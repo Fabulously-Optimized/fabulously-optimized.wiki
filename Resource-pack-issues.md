@@ -26,11 +26,14 @@ Enhanced Block Entities is the mod that makes various blocks faster on latest ve
 
 #### FastChest and Better Beds
 
-Some versions of FO include these mods instead. Here's how to configure them:
+Some versions of FO include these mods instead. For chests:
 
 1. Click `Mods`, search for "FastChest", click the config button (top right, above `Issues`)
 1. Disable the mod, click `Done`.
-1. Repeat for `Better Beds` if necessary.
+
+For beds:
+
+1. Remove or disable the Better Beds mod.
 
 ## Custom items
 _Also known as "custom item textures" or CIT._

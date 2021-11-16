@@ -1,3 +1,13 @@
+## Broken paths
+
+![Contains broken paths](https://i.ibb.co/26cMtqr/Screenshot-20211116-191457.png)
+
+This means the resource pack maker is **using spaces or other non-standard characters** in the file or folder names.
+
+If this is the case, the modpack will warn you and allow overriding it, but note that various glitches may occur.
+
+To fix that, please tell the resource pack maker to only use the following characters in file/folder names: `a-z0-9/._-`.
+
 ## Invisible blocks
 
 #### Enhanced Block Entities
@@ -7,10 +17,6 @@ Enhanced Block Entities is the mod that makes various blocks faster on latest ve
 #### FastChest and Better Beds
 
 Some versions of FO include these mods instead. Here's how to configure them:
-
-## Broken paths
-
-This means the resource pack maker is using spaces or other non-standard characters in the file or folder names, that can cause issues with various mods. To fix that, tell the resource pack maker to only use the following characters in file/folder names: `a-z0-9/._-`.
 
 ## Custom items
 _Also known as "custom item textures" or CIT._

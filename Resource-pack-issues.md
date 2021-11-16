@@ -12,6 +12,8 @@ To fix that, please tell the resource pack maker to only use the following chara
 
 ## Invisible blocks
 
+This may occur when the pack is using broken paths and is trying to change the models of some blocks, like chests.
+
 #### Enhanced Block Entities
 
 Enhanced Block Entities is the mod that makes various blocks faster on latest versions of FO. However, some resource packs may not be supported, so here's how to configure it:

@@ -1,6 +1,6 @@
 Welcome to the Fabulously Optimized wiki!
 
-[⬇️ Installing the pack](https://github.com/Fabulously-Optimized/fabulously-optimized/wiki/Install-instructions) | [🆕 Updating the pack](https://github.com/Fabulously-Optimized/fabulously-optimized/wiki/Update-instructions) | [➕ Adding mods](https://github.com/Fabulously-Optimized/fabulously-optimized/wiki/Adding-more-mods) | [🔧 Configuring mods](https://github.com/Fabulously-Optimized/fabulously-optimized/wiki/Configuring-the-game) | [🗄️ Server setup](https://github.com/Fabulously-Optimized/fabulously-optimized/wiki/Server-setup)
+[⬇️ Installing the pack](https://github.com/Fabulously-Optimized/fabulously-optimized/wiki/Install-instructions) | [🆕 Updating the pack](https://github.com/Fabulously-Optimized/fabulously-optimized/wiki/Update-instructions) | [➕ Adding mods](https://github.com/Fabulously-Optimized/fabulously-optimized/wiki/Adding-more-mods) | [🔧 Configuring mods](https://github.com/Fabulously-Optimized/fabulously-optimized/wiki/Configuring-the-game) | [🖼️ Resource pack info](https://github.com/Fabulously-Optimized/fabulously-optimized/wiki/Resource-pack-issues) | [🗄️ Server setup](https://github.com/Fabulously-Optimized/fabulously-optimized/wiki/Server-setup)
 
 Getting [🦸 Cape](https://github.com/Fabulously-Optimized/fabulously-optimized/wiki/Free-cape) | [🌅 Shaders](https://github.com/Fabulously-Optimized/fabulously-optimized/wiki/Getting-shaders)
 

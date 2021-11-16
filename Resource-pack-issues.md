@@ -33,7 +33,7 @@ Some versions of FO include these mods instead. For chests:
 
 For beds:
 
-1. Remove or disable the Better Beds mod.
+1. Remove or disable the Better Beds mod from your launcher.
 
 ## Custom items
 _Also known as "custom item textures" or CIT._

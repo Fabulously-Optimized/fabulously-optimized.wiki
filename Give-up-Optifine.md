@@ -28,4 +28,6 @@ Additionally, you can enjoy:
 
 Parity with Optifine is an ongoing process. If you're interested in what's coming, [see this list](https://github.com/Madis0/fabulously-optimized/issues?q=is:issue%20is:open%20label:parity).
 
+If you're having issues with Optifine's resource pack features, [see this wiki](https://github.com/Fabulously-Optimized/fabulously-optimized/wiki/Resource-pack-issues).
+
 _See also: [Recommended OptiFine alternatives on Fabric](https://gist.github.com/LambdAurora/1f6a4a99af374ce500f250c6b42e8754), a list that inspired me to create this modpack in the first place._

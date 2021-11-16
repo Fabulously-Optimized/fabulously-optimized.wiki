@@ -16,7 +16,7 @@ To fix that, please tell the resource pack maker to only use the following chara
 
 Enhanced Block Entities is the mod that makes various blocks faster on latest versions of FO. However, some resource packs may not be supported, so here's how to configure it:
 
-1. Click `Mods`, search for "Enhanced Block Entities", click the config button `🎛️` (top right, above `Issues`)
+1. Click `Mods`, search for "Enhanced Block Entities", click the config button (top right, above `Issues`)
 1. Disable any features that seem broken to you. Usually disabling `Enhanced Chests` is enough.
 1. Click `Done`
 

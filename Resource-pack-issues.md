@@ -1,3 +1,5 @@
+Fabulously Optimized supports [various Optifine features](https://github.com/Fabulously-Optimized/fabulously-optimized/wiki/Give-up-Optifine), including resource pack extras. However, the implementation differs from mod to mod and some resource packs are accepted in Optifine even if they are broken, so this page should help you fix some of those issues.
+
 ## Broken paths
 
 If you see this message while activating a resource pack:

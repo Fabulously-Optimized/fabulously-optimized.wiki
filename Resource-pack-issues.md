@@ -1,5 +1,7 @@
 ## Broken paths
 
+If you see this message while activating a resource pack:
+
 ![Contains broken paths](https://i.ibb.co/26cMtqr/Screenshot-20211116-191457.png)
 
 This means the resource pack maker is **using spaces or other non-standard characters** in the file or folder names.
@@ -13,6 +15,10 @@ To fix that, please tell the resource pack maker to only use the following chara
 #### Enhanced Block Entities
 
 Enhanced Block Entities is the mod that makes various blocks faster on latest versions of FO. However, some resource packs may not be supported, so here's how to configure it:
+
+1. Click `Mods`, search for "Enhanced Block Entities", click the config button `🎛️` (top right, above `Issues`)
+1. Disable any features that seem broken to you. Usually disabling `Enhanced Chests` is enough.
+1. Click `Done`
 
 #### FastChest and Better Beds
 

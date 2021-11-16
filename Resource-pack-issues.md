@@ -35,7 +35,7 @@ Some versions of FO include these mods instead. Here's how to configure them:
 ## Custom items
 _Also known as "custom item textures" or CIT._
 
-Currently custom textures for enchanted items are not supported. See [CITResewn#6](https://github.com/SHsuperCM/CITResewn/issues/15)
+Custom textures are supported, except for enchantments. See [CITResewn#6](https://github.com/SHsuperCM/CITResewn/issues/15).
 
 ## Custom entity models
 

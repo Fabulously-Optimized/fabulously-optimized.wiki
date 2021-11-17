@@ -20,7 +20,10 @@ If you need to use Minecraft 1.15 or older, your best bet is adding [multiconnec
 
 ### Will you backport newer modpack changes to older versions?
 
-Yes, but likely only once, after introducing a new major stable release (e.g. 3.0.0). Otherwise it is only done when the old stable release has some kind of huge breakage (like it happened with 1.9.1).
+Occasionally yes. Cases may include: 
+* a major breakage  (like it happened with 1.9.1)
+* after introducing a new major stable release (e.g. during the release of 3.0.0 I will probably release equivalent 2.x.x as well)
+* major updates to most important mods (e.g. Sodium, Lithium, Phosphor)
 
 # Other platforms
 

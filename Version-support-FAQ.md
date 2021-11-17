@@ -25,6 +25,8 @@ Occasionally yes. Cases may include:
 * after introducing a new major stable release (e.g. during the release of 3.0.0 I will probably release equivalent 2.x.x as well)
 * major updates to most important mods (e.g. Sodium, Lithium, Phosphor)
 
+This is done to help you while you _transition_ to the new version, old Minecraft versions are still unsupported and will not receive full parity.
+
 # Other platforms
 
 ### Will you make a [Forge](https://files.minecraftforge.net/) modpack?

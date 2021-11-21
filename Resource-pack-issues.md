@@ -56,7 +56,7 @@ If your resource pack's entities are supported but are still not displayed corre
 1. Search for "Custom Entity Models", click the config button (top right, above `Issues`)
 1. Set "Use model creation fix?" to `No`
 1. Click `Save & Quit` and `Done`
-1. In your world, hold down F3 (and Fn on laptops), press T
+1. In your world, hold down `F3` (and `Fn` on laptops), press `T`
 1. You'll see a short loading screen. After that, check if the models are displayed correctly.
 1. If they still are not, set that setting back to `Yes` and wait for CEM to implement them.
 

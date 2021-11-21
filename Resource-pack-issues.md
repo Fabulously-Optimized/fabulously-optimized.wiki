@@ -42,7 +42,7 @@ For beds:
 ## Custom items
 _Also known as "custom item textures" or CIT._
 
-Custom textures are supported, except for enchantments. See [CITResewn#6](https://github.com/SHsuperCM/CITResewn/issues/15).
+Custom items are supported, except for enchantments. See [CITResewn#6](https://github.com/SHsuperCM/CITResewn/issues/15).
 
 ## Custom entity models
 

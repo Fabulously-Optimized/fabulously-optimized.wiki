@@ -20,7 +20,8 @@ This may occur when the pack is using broken paths and is trying to change the m
 
 Enhanced Block Entities is the mod that makes various blocks faster on latest versions of FO. Some optimizations may not be supported by your resource packs, so here's how to configure it:
 
-1. Click `Mods`, search for "Enhanced Block Entities", click the config button (top right, above `Issues`)
+1. Click `Mods`
+1. Search for "Enhanced Block Entities", click the config button (top right, above `Issues`)
 1. Disable any blocks that seem broken to you. Usually disabling `Enhanced Chests` is enough.
 1. Click `Done`
 
@@ -28,7 +29,8 @@ Enhanced Block Entities is the mod that makes various blocks faster on latest ve
 
 Some versions of FO include these mods instead. For chests:
 
-1. Click `Mods`, search for "FastChest", click the config button (top right, above `Issues`)
+1. Click `Mods`
+1. Search for "FastChest", click the config button (top right, above `Issues`)
 1. Disable the mod, click `Done`.
 
 For beds:
@@ -47,6 +49,16 @@ Custom textures are supported, except for enchantments. See [CITResewn#6](https:
 _Or "mobs with a custom shape"._
 
 Partly supported. [See here for a list of supported entity types and features.](https://github.com/dorianpb/cem#differences)
+
+If your resource pack's entities are supported but are still not displayed correctly, you can try this:
+
+1. Click `Mods`
+1. Search for "Custom Entity Models", click the config button (top right, above `Issues`)
+1. Set "Use model creation fix?" to `No`
+1. Click `Save & Quit` and `Done`
+1. In your world, hold down F3 (and Fn on laptops), press T
+1. You'll see a short loading screen. After that, check if the models are displayed correctly.
+1. If they still are not, set that setting back to `Yes` and wait for CEM to implement them.
 
 ## Random mobs
 

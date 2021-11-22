@@ -73,3 +73,16 @@ Currently the only way to update is to "reinstall" the pack.
 1. If you want [FO default settings](https://github.com/Madis0/fabulously-optimized/wiki/Changed-options) as well, delete `options.txt` (your vanilla options will be reset)
 1. Launch the installed Fabric profile
 1. If you now see "Fabulously Optimized" in the right bottom corner and its version number is newer than before, you're done!
+
+### Resetting settings
+
+Because the pack is using YOSBR, your vanilla options and most of the mod ones will not change when you upgrade, [despite what is stated in the changelog](https://github.com/Fabulously-Optimized/fabulously-optimized/blob/main/CHANGELOG.md). 
+This is made so that you can upgrade without having to reconfigure your options all the time. However, at some point you may still want to do that in order to get the latest changes. So:
+
+1. Open the modpack folder.
+   * CurseForge Launcher: right click on the modpack tile -> `Open Folder`
+   * MultiMC: right click on the instance -> `Minecraft Folder`
+   * GDLauncher: right click on the instance -> `Open Folder`
+   * Vanilla launcher: go to `Installations` tab -> hover on the instance -> click `📁`
+1. Delete `options.txt` if you prefer (these are vanilla options - [see this wiki for what's changed](https://github.com/Fabulously-Optimized/fabulously-optimized/wiki/Changed-options))
+1. Open "config" and delete the following:

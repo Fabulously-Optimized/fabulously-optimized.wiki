@@ -84,7 +84,7 @@ This is made so that you can upgrade without having to reconfigure your options 
    * MultiMC: right click on the instance -> `Minecraft Folder`
    * GDLauncher: right click on the instance -> `Open Folder`
    * Vanilla launcher: go to `Installations` tab -> hover on the instance -> click `📁`
-1. Delete `options.txt` if you prefer (these are vanilla options - [see this wiki for what's changed](https://github.com/Fabulously-Optimized/fabulously-optimized/wiki/Changed-options))
+1. Delete `options.txt` if you prefer (these are vanilla options - [see what the modpack changes](https://github.com/Fabulously-Optimized/fabulously-optimized/wiki/Changed-options))
 1. Open "config" and delete the following:
    * _fabric_ folder
    * _config.json5_ inside _slightguimodifications_

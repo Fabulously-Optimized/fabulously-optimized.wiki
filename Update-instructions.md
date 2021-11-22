@@ -86,3 +86,12 @@ This is made so that you can upgrade without having to reconfigure your options 
    * Vanilla launcher: go to `Installations` tab -> hover on the instance -> click `📁`
 1. Delete `options.txt` if you prefer (these are vanilla options - [see this wiki for what's changed](https://github.com/Fabulously-Optimized/fabulously-optimized/wiki/Changed-options))
 1. Open "config" and delete the following:
+   * _fabric_ folder
+   * _config.json5_ inside _slightguimodifications_
+   * other files, except for 
+        * _citresewn.json_
+        * _fabric_loader_dependencies.json_
+        * _midnightlib.json_
+        * _sodium-mixins.properties_
+        * _yosbr_ folder
+1. Launch the game and new options are applied.

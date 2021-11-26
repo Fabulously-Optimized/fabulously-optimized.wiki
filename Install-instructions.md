@@ -43,3 +43,7 @@ For macOS or Linux [you need Java](https://adoptium.net) to run the Fabric insta
 1. If you now see "Fabulously Optimized" in the right bottom corner, you're done!
 
 A simple installer for vanilla launcher [is coming soon](https://github.com/Madis0/fabulously-optimized/issues/110)!
+
+### Other launchers
+
+Technically you can install it in _some_ other launchers that support Curseforge modpacks or in _any_ launcher by following the vanilla instructions. However, I do not give support for them.

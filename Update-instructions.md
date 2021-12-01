@@ -91,7 +91,5 @@ This is made so that you can upgrade without having to reconfigure your options 
    * other files, except for 
         * _citresewn.json_
         * _fabric_loader_dependencies.json_
-        * _midnightlib.json_
-        * _sodium-mixins.properties_
         * _yosbr_ folder
 1. Launch the game and new options are applied.

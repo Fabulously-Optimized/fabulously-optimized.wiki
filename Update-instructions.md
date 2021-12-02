@@ -32,7 +32,7 @@ In most cases:
 1. Run the existing version, wait for the progress bar to fill up
 1. Check the version difference in the bottom right corner.
 
-To update the Fabric Loader (if you get an error like "mod X needs Fabric x.y.z"):
+To update the Fabric Loader (if you get an error like "mod X needs fabric-loader x.y.z"):
 
 1. Click the instance
 1. Click `Edit Instance`

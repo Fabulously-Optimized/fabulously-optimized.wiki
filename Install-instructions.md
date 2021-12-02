@@ -9,14 +9,14 @@ Or with the launcher already open:
 1. Click `Install`
 
 ### MultiMC
-1.17 needs Java 16+, 1.18 needs Java 17+ [Install link](https://www.oracle.com/java/technologies/downloads/)
+1.17 needs Java 16+, 1.18 needs Java 17+. [Install link](https://www.oracle.com/java/technologies/downloads/)
 
 1. Go to [Files](https://www.curseforge.com/minecraft/modpacks/fabulously-optimized/files)
 2. Click `Download` on the latest _MultiMC_ version
 3. Drag the ZIP-archive to MultiMC window
 
 ### MultiMC (auto-update)
-1.17 needs Java 16+, 1.18 needs Java 17+ [Install link](https://www.oracle.com/java/technologies/downloads/)
+1.17 needs Java 16+, 1.18 needs Java 17+. [Install link](https://www.oracle.com/java/technologies/downloads/)
 
 1. Go to [readme](https://github.com/Fabulously-Optimized/fabulously-optimized#downloads), click "Alternative downloads"
 2. Click the version number you need in the MultiMC (auto-update) section  
@@ -30,7 +30,7 @@ Or with the launcher already open:
 1. Click ➡️ on the bottom right
 
 ### Minecraft Launcher (the vanilla)
-For macOS or Linux [you need Java](https://adoptium.net) to run the Fabric installer.
+For macOS or Linux [you need Java](https://www.oracle.com/java/technologies/downloads/) to run the Fabric installer.
 
 1. Download and install [Fabric Loader](https://fabricmc.net/use/) (choose EXE for Windows and JAR for others)
 1. Open Minecraft Launcher, click `Installations` and then click 📂 on the Fabric installation

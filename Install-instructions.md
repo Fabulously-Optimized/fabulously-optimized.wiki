@@ -13,7 +13,7 @@ Or with the launcher already open:
 
 1. Go to [Files](https://www.curseforge.com/minecraft/modpacks/fabulously-optimized/files)
 2. Click `Download` on the latest _MultiMC_ version
-   * Don't see the MultiMC version? Click the title of CurseForge version you need and scroll down, you'll find the MultiMC variant there. 
+   * Don't see the MultiMC version? Click the title of the CurseForge version you need and scroll down, you'll find the MultiMC variant there. 
 3. Drag the ZIP-archive to MultiMC window
 
 ### MultiMC (auto-update)
@@ -37,7 +37,7 @@ For macOS or Linux [you need Java](https://www.oracle.com/java/technologies/down
 1. Open Minecraft Launcher, click `Installations` and then click 📂 on the Fabric installation
 1. Go to [Files](https://www.curseforge.com/minecraft/modpacks/fabulously-optimized/files) on Curseforge
 1. Click `Download` the latest _MultiMC_ version of the pack
-   * Don't see the MultiMC version? Click the title of CurseForge version you need and scroll down, you'll find the MultiMC variant there. 
+   * Don't see the MultiMC version? Click the title of the CurseForge version you need and scroll down, you'll find the MultiMC variant there. 
 1. Open the zip file, go to _Fabulously Optimized x.x.x_ > _.minecraft_
 1. Copy all folders to your .minecraft folder, if asked - replace the files
 1. If you want [FO default settings](https://github.com/Madis0/fabulously-optimized/wiki/Changed-options) as well, delete `options.txt` (your vanilla options will be reset)

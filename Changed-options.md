@@ -7,7 +7,7 @@ Because the pack is using YOSBR, the options will only change if you do not have
 | Option | Description | Vanilla | Modpack | Why changed? |
 |-|-|-|-|-|
 | autoJump | Makes the player jump when approaching a 1-height block | true | false | In vanilla it is more annoying than useful, many people disable it |
-| snooperEnabled | Toggles [Snooper](https://minecraft.fandom.com/wiki/Snooper), a hardware analytics service.  The feature was removed in 1.13 but it still exists in options (and defaults to enabled) for some reason.  | true | false | Just in case, to improve privacy |
+| snooperEnabled | Toggles [Snooper](https://minecraft.fandom.com/wiki/Snooper), a hardware analytics service.  The feature was removed in 1.13 but it still exists in options (and defaults to enabled) for some reason.  | true | false | Just in case, to improve privacy. In 1.18+ [No Telemetry](https://www.curseforge.com/minecraft/mc-mods/no-telemetry/) is used to actually enforce it. |
 | darkMojangStudiosBackground | Makes the splash screen black and white | false | true | Black background is less intrusive than red, partial Bedrock Edition parity |
 | gamma | Screen brightness | 0.0 | 0.5 | Better view at night and in dark caves, +50% compared to vanilla's Moody, 1.18 parity |
 | guiScale | Size of the menu and interface elements | 0 | 3 | 3 is usable on all screens, 0 (Auto) can get too large on Full HD and larger screens |

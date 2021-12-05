@@ -16,7 +16,7 @@ As of 2.2.0, Fabulously Optimized includes a resource pack "Mod Menu Helper" tha
 
 6. Keep the text short and simple, you can add or remove words to make it fit better. 
    * Do not change the color format (paragraph sign), pencil emoji or newlines (\n)
-7. Test in-game by deactivating "Mod Menu Helper.zip" and activating "Mod Menu Helper" instead
+7. Test in-game by going into `Options...` -> `Resource Packs...`, deactivating "Mod Menu Helper.zip" and activating "Mod Menu Helper" instead, then looking at `Mods` in your language.
    * The lines **must be** fully visible in a maximised Full HD (1920×1080) screen using the default font. If your language uses the Unicode font by default, consider that instead.
    * As you test, you can use F3+J to reload languages.
 8. If you're satisfied with your translation, copy the full text.

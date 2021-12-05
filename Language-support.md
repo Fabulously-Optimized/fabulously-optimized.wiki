@@ -16,13 +16,14 @@ As of 2.2.0, Fabulously Optimized includes a resource pack "Mod Menu Helper" tha
 
 6. Keep the text short and simple, you can add or remove words to make it fit better. 
   * Do not change the color format (paragraph sign), pencil emoji or newlines (\n)
+7. Test in-game by deactivating "Mod Menu Helper.zip" and activating "Mod Menu Helper" instead
   * The lines **must be** fully visible in a maximised Full HD (1920×1080) screen using the default font. If your language uses the Unicode font by default, consider that instead.
   * As you test, you can use F3+J to reload languages.
-7. If you're satisfied with your translation, copy the full text.
-8. [Click here](https://github.com/Fabulously-Optimized/fabulously-optimized/blob/main/Mod%20Menu%20Helper/assets/modmenu/lang/), then Add file -> Create new file
-9. You'll fork the project and have a new file window open. Name the file the same way you did previously and paste the translation.
-10. Commit the file and create a pull request. If your translation is properly formatted and fits into the rows, I will accept it
-11. Wait for the next version for the modpack to see it in-game :P
+8. If you're satisfied with your translation, copy the full text.
+9. [Click here](https://github.com/Fabulously-Optimized/fabulously-optimized/blob/main/Mod%20Menu%20Helper/assets/modmenu/lang/), then Add file -> Create new file
+10. You'll fork the project and have a new file window open. Name the file the same way you did previously and paste the translation.
+11. Commit the file and create a pull request. If your translation is properly formatted and fits into the rows, I will accept it
+12. Wait for the next version for the modpack to see it in-game :P
 
 ### Translating mods
 

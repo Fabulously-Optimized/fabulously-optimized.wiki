@@ -62,6 +62,11 @@ If your resource pack's entities are supported but are still not displayed corre
 1. You'll see a short loading screen. After that, check if the models are displayed correctly.
 1. If they still are not, set that setting back to `Yes` and wait for CEM to implement them.
 
+## Emissive textures
+_Or "making any block light up".
+
+Currently not supported. See [Continuity#7](https://github.com/PepperCode1/Continuity/issues/7).
+
 ## Random mobs
 
 _Or "mobs with randomized textures"._

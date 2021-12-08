@@ -63,7 +63,7 @@ If your resource pack's entities are supported but are still not displayed corre
 1. If they still are not, set that setting back to `Yes` and wait for CEM to implement them.
 
 ## Emissive textures
-_Or "making any block light up".
+_Or "making any block light up"._
 
 Currently not supported. See [Continuity#7](https://github.com/PepperCode1/Continuity/issues/7).
 

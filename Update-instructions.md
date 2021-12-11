@@ -40,7 +40,7 @@ To update the Fabric Loader (if you get an error like "mod X needs fabric-loader
 1. Click `Install Fabric`, click `OK`
 1. `Close` the window, you can now play the game.
 
-If there is a new Minecraft version:
+If there is a new Minecraft version or you are lazy to update your Fabric Loader:
 
 1. Go to [readme](https://github.com/Fabulously-Optimized/fabulously-optimized#downloads), click "Alternative downloads"
 2. Click the version number you need in the MultiMC (auto-update) section  

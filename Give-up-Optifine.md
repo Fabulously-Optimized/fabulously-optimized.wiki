@@ -30,4 +30,4 @@ Parity with Optifine is an ongoing process. If you're interested in what's comin
 
 If you're having issues with Optifine's resource pack features, [see this wiki](https://github.com/Fabulously-Optimized/fabulously-optimized/wiki/Resource-pack-issues).
 
-_See also: [Recommended OptiFine alternatives on Fabric](https://gist.github.com/LambdAurora/1f6a4a99af374ce500f250c6b42e8754), a list that inspired me to create this modpack in the first place._
+_See also: [Recommended OptiFine alternatives on Fabric](https://lambdaurora.dev/optifine_alternatives), a list that inspired me to create this modpack in the first place._

@@ -9,7 +9,7 @@ Or with the launcher already open:
 1. Click `Install`
 
 ### MultiMC
-1.17 needs Java 16+, 1.18 needs Java 17+. [Install link](https://www.oracle.com/java/technologies/downloads/)
+1.17 needs Java 16+, 1.18 needs Java 17+. [Get Java](https://www.oracle.com/java/technologies/downloads/)
 
 1. Go to [Files](https://www.curseforge.com/minecraft/modpacks/fabulously-optimized/files)
 2. Click `Download` on the latest _MultiMC_ version
@@ -17,7 +17,7 @@ Or with the launcher already open:
 3. Drag the ZIP-archive to MultiMC window
 
 ### MultiMC (auto-update)
-1.17 needs Java 16+, 1.18 needs Java 17+. [Install link](https://www.oracle.com/java/technologies/downloads/)
+1.17 needs Java 16+, 1.18 needs Java 17+. [Get Java](https://www.oracle.com/java/technologies/downloads/)
 
 1. Go to [readme](https://github.com/Fabulously-Optimized/fabulously-optimized#downloads), click "Alternative downloads"
 2. Click the version number you need in the MultiMC (auto-update) section  

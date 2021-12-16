@@ -9,7 +9,7 @@ You can re-enable content management after the update.
 1. After updating you can run it and check the version difference in the bottom right corner.
 
 ### MultiMC
-1.17 needs Java 16+, 1.18 needs Java 17+. [Install link](https://www.oracle.com/java/technologies/downloads/)
+1.17 needs Java 16+, 1.18 needs Java 17+. [Get Java](https://www.oracle.com/java/technologies/downloads/)
 
 1. Go to [Files](https://www.curseforge.com/minecraft/modpacks/fabulously-optimized/files)
 1. Click `Download` on the latest _MultiMC_ version
@@ -26,7 +26,7 @@ You can re-enable content management after the update.
 1. If everything looks right, delete the old version
 
 ### MultiMC (auto-update)
-1.17 needs Java 16+, 1.18 needs Java 17+. [Install link](https://www.oracle.com/java/technologies/downloads/)
+1.17 needs Java 16+, 1.18 needs Java 17+. [Get Java](https://www.oracle.com/java/technologies/downloads/)
 
 In most cases:
 1. Run the existing version, wait for the progress bar to fill up

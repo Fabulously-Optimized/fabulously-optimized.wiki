@@ -62,6 +62,8 @@ If your resource pack's entities are supported but are still not displayed corre
 1. You'll see a short loading screen. After that, check if the models are displayed correctly.
 1. If they still are not, set that setting back to `Yes` and wait for CEM to implement them.
 
+See also: [cem#9](https://github.com/dorianpb/cem/issues/9)
+
 ## Emissive textures
 _Or "making any block light up"._
 

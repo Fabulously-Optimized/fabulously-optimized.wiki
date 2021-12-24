@@ -44,9 +44,9 @@ This tutorial is with an assumption that you have the pack already installed and
 
 ## Other hints
 
-* Looking for mods that may improve your use case but were rejected from the modpack? [See this wiki!](https://github.com/Madis0/fabulously-optimized/wiki/Mods-that-won't-be-included)
-* Want to suggest your mod to everyone? Check out [the issues of this repo](https://github.com/Madis0/fabulously-optimized/issues).
+* Need to disable a mod instead? [See this page.](https://github.com/Fabulously-Optimized/fabulously-optimized/wiki/Disabling-mods)
+* Looking for mods that may improve your use case but were rejected from the modpack? [See this wiki!](https://github.com/Fabulously-Optimized/fabulously-optimized/issues?q=is%3Aissue+label%3Arejected+is%3Aclosed+label%3Amod)
+* Want to suggest your mod to everyone? Check out [the issues of this repo](https://github.com/Fabulously-Optimized/fabulously-optimized/issues).
 * Coming from Forge and don't know what to install? Check out the [community list of equivalent mods](https://gist.github.com/TrueCP6/4853f15015b210fd3b1e210e9e485f83#file-forge-to-fabric-ports-md).
 * Is Curseforge search too confusing for you? Try [FiberMC](https://fibermc.com), an alternative site displaying only Fabric mods from Curseforge with a fast and flexible search.
 * Looking for Fabric-exclusive mods? [Modrinth](https://modrinth.com/mods?q=&f=categories%3Afabric) is a new modding platform where many Fabric developers go nowadays, which has some cool stuff you'll not find on Curseforge.
-* Do you instead want to remove mods (e.g. replace Sodium with Canvas)? Then simply look up the last steps which explain JAR or mod management and instead of adding, delete them.

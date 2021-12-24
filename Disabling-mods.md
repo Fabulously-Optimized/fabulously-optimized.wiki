@@ -14,8 +14,6 @@ Note: you can also delete the mod(s), but that will make it harder to [use them 
 
 ### CurseForge Launcher
 
-Method 1
-
 1. Open CurseForge Launcher
 1. Go to `My Modpacks`, click on Fabulously Optimized
 1. Click on the three dots, select `Profile Options`

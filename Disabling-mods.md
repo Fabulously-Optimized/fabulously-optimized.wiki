@@ -6,8 +6,8 @@ Note: you can also delete the mod(s), but that will make it harder to use them l
 
 1. With the game open, click `Mods`
 1. Scroll down to the specific mod you want to disable, note the third row with the pencil icon ✏️
-   * If the pencil is blue and the text says "Toggle mod", click the config button ![](https://i.ibb.co/QnydfWZ/image.png) and find the setting that disables the mod
-   * If the pencil is blue and the text says something else, click the config button ![](https://i.ibb.co/QnydfWZ/image.png) and see if you can disable the specific feature you need
+   * If the pencil is blue and the text says "Toggle mod", click the config button ![](https://i.ibb.co/j35cBtn/image.png) and find the setting that disables the mod
+   * If the pencil is blue and the text says something else, click the config button ![](https://i.ibb.co/j35cBtn/image.png) and see if you can disable the specific feature you need
    * If the pencil is gray and there is no config button, follow your launcher-specific instructions below
    * If you don't see any pencils, you don't have the Mod Menu Helper resource pack enabled for some reason.
         1. Click `Done`

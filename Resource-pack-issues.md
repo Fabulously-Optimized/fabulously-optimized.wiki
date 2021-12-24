@@ -23,7 +23,7 @@ This may occur when the pack is using broken paths and is trying to change the m
 Enhanced Block Entities is the mod that makes various blocks faster on latest versions of FO. Some optimizations may not be supported by your resource packs, so here's how to configure it:
 
 1. Click `Mods`
-1. Search for "Enhanced Block Entities", click the config button ![](https://i.ibb.co/QnydfWZ/image.png)
+1. Search for "Enhanced Block Entities", click the config button ![](https://i.ibb.co/j35cBtn/image.png)
 1. Disable any blocks that seem broken to you. Usually disabling `Enhanced Chests` is enough.
 1. Click `Done`
 
@@ -32,7 +32,7 @@ Enhanced Block Entities is the mod that makes various blocks faster on latest ve
 Some versions of FO include these mods instead. For chests:
 
 1. Click `Mods`
-1. Search for "FastChest", click the config button ![](https://i.ibb.co/QnydfWZ/image.png)
+1. Search for "FastChest", click the config button ![](https://i.ibb.co/j35cBtn/image.png)
 1. Disable the mod, click `Done`.
 
 For beds:

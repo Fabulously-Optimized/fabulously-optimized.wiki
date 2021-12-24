@@ -1,6 +1,6 @@
 Don't like a feature or having a mod conflict? Easiest way to resolve it is to disable the mod. For resource pack-related issues, [see this page](https://github.com/Fabulously-Optimized/fabulously-optimized/wiki/Resource-pack-issues).
 
-Note: you can also delete the mod(s), but that will make it harder to use them later, unless you remember the mod's name exactly.
+Note: you can also delete the mod(s), but that will make it harder to [use them later](https://github.com/Fabulously-Optimized/fabulously-optimized/wiki/Adding-more-mods), unless you remember the mod's name exactly.
 
 ### Mod Menu
 

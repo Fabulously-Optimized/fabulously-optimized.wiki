@@ -2,6 +2,20 @@ Don't like a feature or having a mod conflict? Easiest way to resolve it is to d
 
 Note: you can also delete the mod(s), but that will make it harder to use them later, unless you remember the mod's name exactly.
 
+### Mod Menu
+
+1. With the game open, click `Mods`
+1. Scroll down to the specific mod you want to disable, note the third row with the pencil icon ✏️
+   * If the pencil is blue and the text says "Toggle mod", click the config button ![](https://i.ibb.co/QnydfWZ/image.png) and find the setting that disables the mod
+   * If the pencil is blue and the text says something else, click the config button ![](https://i.ibb.co/QnydfWZ/image.png) and see if you can disable the specific feature you need
+   * If the pencil is gray and there is no config button, follow your launcher-specific instructions below
+   * If you don't see any pencils, you don't have the Mod Menu Helper resource pack enabled for some reason.
+        1. Click `Done`
+        1. Click `Options...`
+        1. Click `Resource Packs...`
+        1. Click `⏵` on "Mod Menu Helper.zip"
+        1. Click `Done`
+
 ### CurseForge Launcher
 
 Method 1
@@ -20,8 +34,8 @@ Method 2
 1. Go to `My Modpacks`, click on Fabulously Optimized
 1. Click on the three dots, select `Open Folder`
 1. Click `mods`
-1. Rename the specific mod from `modname.jar` to `modname.jar-old`
-   * Don't see ".jar"? [See this page.](https://www.thewindowsclub.com/show-file-extensions-in-windows)
+1. Rename the specific mod from "modname.jar" to "modname.jar-old"
+   * Don't see ".jar" at the end of the name? [See this page for help.](https://www.thewindowsclub.com/show-file-extensions-in-windows)
    * Rename ".jar-old" back to ".jar" to use the mod again.
 
 ### GDLauncher:
@@ -43,6 +57,6 @@ Method 2
 1. Open Minecraft Launcher, click on `Installations`
 1. Click the folder icon on the profile you've created for the pack (could be named Fabric)
 1. Click `mods`
-1. Rename the specific mod from `modname.jar` to `modname.jar-old`
-   * Don't see ".jar"? [See this page.](https://www.thewindowsclub.com/show-file-extensions-in-windows)
+1. Rename the specific mod from "modname.jar" to "modname.jar-old"
+   * Don't see ".jar" at the end of the name? [See this page for help.](https://www.thewindowsclub.com/show-file-extensions-in-windows)
    * Rename ".jar-old" back to ".jar" to use the mod again.

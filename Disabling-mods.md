@@ -24,16 +24,6 @@ Method 1
 
 **Note: you must disable "Allow content management for this profile" in order to update the modpack.**
 
-Method 2
-
-1. Open CurseForge Launcher
-1. Go to `My Modpacks`, click on Fabulously Optimized
-1. Click on the three dots, select `Open Folder`
-1. Click `mods`
-1. Rename the specific mod from "modname.jar" to "modname.jar-old"
-   * Don't see ".jar" at the end of the name? [See this page for help.](https://www.thewindowsclub.com/show-file-extensions-in-windows)
-   * Rename ".jar-old" back to ".jar" to use the mod again.
-
 ### GDLauncher:
 
 1. Open GDLauncher

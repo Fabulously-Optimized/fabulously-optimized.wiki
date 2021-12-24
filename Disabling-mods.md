@@ -37,6 +37,10 @@ Notes:
 1. Click on Fabulously Optimized, then `Edit Instance`
 1. Go to `Loader mods`
 1. Find the mod you need, uncheck the checkbox.
+
+### MultiMC (auto-update)
+
+Unfortunately, the normal MultiMC method won't work with this as it redownloads disabled mods on launch. See [issue #81](https://github.com/Fabulously-Optimized/fabulously-optimized/issues/81) for a workaround.
  
 ### Minecraft Launcher (vanilla)
 

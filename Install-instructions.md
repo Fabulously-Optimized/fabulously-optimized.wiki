@@ -1,4 +1,4 @@
-### CurseForge Launcher
+### [CurseForge Launcher](https://download.curseforge.com/)
 1. Go to [Files](https://www.curseforge.com/minecraft/modpacks/fabulously-optimized/files)
 1. Click `Install` on the topmost CurseForge version
 1. Accept the prompt (if asked), download should start 
@@ -8,7 +8,7 @@ Or with the launcher already open:
 1. Search "Fabulously Optimized"
 1. Click `Install`
 
-### MultiMC
+### [MultiMC](https://multimc.org/)
 1.17 needs Java 16+, 1.18 needs Java 17+. [Get Java](https://www.oracle.com/java/technologies/downloads/)
 
 1. Go to [Files](https://www.curseforge.com/minecraft/modpacks/fabulously-optimized/files)
@@ -17,21 +17,21 @@ Or with the launcher already open:
    * If you don't see any mods inside the zip or only see one, you downloaded the wrong version.
 3. Drag the ZIP-archive to MultiMC window
 
-### MultiMC (auto-update)
+### [MultiMC](https://multimc.org/) (auto-update)
 1.17 needs Java 16+, 1.18 needs Java 17+. [Get Java](https://www.oracle.com/java/technologies/downloads/)
 
 1. Go to [readme](https://github.com/Fabulously-Optimized/fabulously-optimized#downloads), click "Alternative downloads"
 2. Click the version number you need in the MultiMC (auto-update) section  
 3. Drag the ZIP-archive to MultiMC window
 
-### GDLauncher
+### [GDLauncher](https://gdevs.io/)
 1. Click ➕ on bottom left corner
 1. Select `CurseForge` tab
 1. Search for "Fabulously Optimized"
 1. Click `Download Latest`
 1. Click ➡️ on the bottom right
 
-### Minecraft Launcher (the vanilla)
+### [Minecraft Launcher](https://www.minecraft.net/en-us/download) (the vanilla)
 For macOS or Linux [you need Java](https://www.oracle.com/java/technologies/downloads/) to run the Fabric installer.
 
 1. Download and install [Fabric Loader](https://fabricmc.net/use/) (choose EXE for Windows and JAR for others)

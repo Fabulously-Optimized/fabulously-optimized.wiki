@@ -1,4 +1,4 @@
-While I only intend to add mods that fit vanilla style, you are free to add any Fabric mod you want for your Minecraft! Please remove any custom mods before asking for support, however.
+While I only intend to add mods that fit vanilla style, you are free to add any Fabric mod you want for your Minecraft! **However, please remove any custom mods before asking for support.**
 
 This tutorial is with an assumption that you have the pack already installed and launcher opened. [If you don't, see these instructions.](https://github.com/Madis0/fabulously-optimized/wiki/Install-instructions)
 

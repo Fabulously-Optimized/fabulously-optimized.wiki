@@ -2,7 +2,7 @@ One of the goals of Fabulously Optimized is to provide feature parity with [Opti
 
 Here is the list of Optifine features that are supported in this modpack:
 
-* Performance optimizations - [Sodium](https://www.curseforge.com/minecraft/mc-mods/sodium), [Lithium](https://www.curseforge.com/minecraft/mc-mods/lithium), [Hydrogen](https://modrinth.com/mod/hydrogen) [etc.](https://github.com/Madis0/fabulously-optimized#smooth)
+* Performance optimizations - [Sodium](https://www.curseforge.com/minecraft/mc-mods/sodium), [Lithium](https://www.curseforge.com/minecraft/mc-mods/lithium), [Starlight](https://www.curseforge.com/minecraft/mc-mods/starlight) [etc.](https://github.com/Madis0/fabulously-optimized#smooth)
 * Shaders - [Iris](https://www.curseforge.com/minecraft/mc-mods/irisshaders) ([tutorial](https://github.com/Madis0/fabulously-optimized/wiki/Getting-shaders))
 * Capes - [Fabric Capes](https://www.curseforge.com/minecraft/mc-mods/capes) ([tutorial](https://github.com/Madis0/fabulously-optimized/wiki/Free-cape))
 * Zoom - [WI Zoom](https://www.curseforge.com/minecraft/mc-mods/wi-zoom)

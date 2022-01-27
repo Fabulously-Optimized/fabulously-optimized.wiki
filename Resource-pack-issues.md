@@ -73,11 +73,11 @@ Currently not supported. See [Continuity#7](https://github.com/PepperCode1/Conti
 
 _Or "mobs with randomized textures"._
 
-Currently not supported. Follow [issue #72](https://github.com/Fabulously-Optimized/fabulously-optimized/issues/72) for details.
+Currently not supported. Follow [issue #75](https://github.com/Fabulously-Optimized/fabulously-optimized/issues/75) for details.
 
 ## Custom sky
 
 _Or "custom skymap"._
 
-Currently not supported. Follow [issue #75](https://github.com/Fabulously-Optimized/fabulously-optimized/issues/75) for details.
+Currently not supported. Follow [issue #72](https://github.com/Fabulously-Optimized/fabulously-optimized/issues/72) for details.
 

@@ -69,12 +69,6 @@ _Or "making any block light up"._
 
 Currently not supported. See [Continuity#7](https://github.com/PepperCode1/Continuity/issues/7).
 
-## Random mobs
-
-_Or "mobs with randomized textures"._
-
-Currently not supported. Follow [issue #75](https://github.com/Fabulously-Optimized/fabulously-optimized/issues/75) for details.
-
 ## Custom sky
 
 _Or "custom skymap"._

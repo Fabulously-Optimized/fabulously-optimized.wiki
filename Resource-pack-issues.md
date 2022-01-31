@@ -41,11 +41,6 @@ For beds:
 1. Remove or disable the Better Beds mod from your launcher.
 1. Start the game and see if it is fixed.
 
-## Custom items
-_Also known as "custom item textures" or CIT._
-
-Custom items are supported, except for enchantments. See [CITResewn#6](https://github.com/SHsuperCM/CITResewn/issues/15).
-
 ## Custom entity models
 
 _Or "mobs with a custom shape"._

@@ -1,3 +1,5 @@
+**Prefer video tutorials instead of text? [Click here!](https://github.com/Fabulously-Optimized/fabulously-optimized#reviews)**
+
 ### [CurseForge Launcher](https://download.curseforge.com/)
 1. Go to [Files](https://www.curseforge.com/minecraft/modpacks/fabulously-optimized/files)
 1. Click `Install` on the topmost CurseForge version

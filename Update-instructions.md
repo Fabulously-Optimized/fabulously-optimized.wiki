@@ -85,7 +85,7 @@ If there is a new Minecraft version or you are lazy to update your Fabric Loader
 ### Minecraft Launcher (the vanilla)
 Currently the only way to update is to "reinstall" the pack.
 
-1. Download and install [Fabric Loader](https://fabricmc.net/use/) **version 0.12.12**
+1. Download and install [Fabric Loader](https://fabricmc.net/use/) **version 0.13.1**
 1. Open Minecraft Launcher, click `Installations` and then click 📂 on the Fabric installation
 1. Go to [Files](https://www.curseforge.com/minecraft/modpacks/fabulously-optimized/files) on Curseforge
 1. Click `Download` the latest **MultiMC version** of the pack

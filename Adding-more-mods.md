@@ -4,6 +4,8 @@ This tutorial is with an assumption that you have the pack already installed and
 
 ### CurseForge Launcher
 
+Method 1:
+
 1. Open CurseForge Launcher
 1. Go to `My Modpacks`, click on Fabulously Optimized
 1. Click on the three dots, select `Profile Options`
@@ -13,6 +15,16 @@ This tutorial is with an assumption that you have the pack already installed and
 1. Run the game by clicking `Play`. You should now have the new mod(s) installed!
 
 **Note: you must disable "Allow content management for this profile" in order to update the modpack.**
+
+Method 2:
+
+1. [Open Curseforge site](https://www.curseforge.com/minecraft/mc-mods?filter-game-version=2020709689%3A7499&filter-sort=4), search for a compatible mod
+1. On the compatible version, click Install
+   * You **will** get an error if you click install on the wrong version (e.g. if 1.16.5 Forge is the default), even if the correct one is available as well
+1. Curseforge Launcher opens. Click `Select a profile`
+1. Select "Fabulously Optimized", click `Install`
+1. The mod will be added to the FO profile
+1. Run the game by clicking `Play`. You should now have the new mod(s) installed!
 
 ### GDLauncher:
 

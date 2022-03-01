@@ -8,6 +8,12 @@ It is a normal MultiMC modpack that simply launches [packwiz](https://github.com
 
 The same way you would install any other MultiMC modpack - download the zip and drag to MultiMC window.
 
+### How does it update?
+
+It asks the server if the modpack has any updates every time you launch it. This means you do need internet or you'll get an error (though you can skip the error).
+
+It does _not_ auto-update the individual mods outside of what is set in the the modpack. This is a common misconception and it could cause problems anyway.
+
 ### Why are you not distributing it in Curseforge?
 
 * To keep it visible in files list, I'd have to reupload it every time I update the pack, which is often unnecessary.

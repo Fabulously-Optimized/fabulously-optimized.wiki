@@ -10,7 +10,9 @@ The same way you would install any other MultiMC modpack - download the zip and 
 
 ### How does it update?
 
-It asks the server if the modpack has any updates every time you launch it. This means you do need internet or you'll get an error (though you can skip the error).
+It asks the server if the modpack has any updates every time you launch it. If there are any, they will be downloaded and launched, otherwise the current game will launch.
+
+This means you do need internet or you'll get an error (though you can skip the error).
 
 It does _not_ auto-update the individual mods outside of what is set in the the modpack. This is a common misconception and it could cause problems anyway.
 

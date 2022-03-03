@@ -34,4 +34,46 @@ That's the time when you'll have to download a new version of the MultiMC pack, 
 
 ### Can I ignore some of the mods?
 
-See [issue #81](https://github.com/Madis0/fabulously-optimized/issues/81) for a current workaround and [packwiz issue #6](https://github.com/comp500/packwiz-installer/issues/6) for planned addition.
+There's a workaround which is tested in Linux and will probably work in MacOS, but **not** in Windows..
+
+* First things first you have to install the scripts that will ignore the mods.. Open your file manager and select the folder you want to install the scripts that will ignore the mods you'll select (Suggested: the instance's folder). Then, right click within the folder and select "Open Terminal". If this option does not exist in your Mac, you could use [this](https://www.petenetlive.com/KB/Article/0001060) tutorial (or Google it 😅)
+
+![Screenshot-1](https://user-images.githubusercontent.com/77157639/156615703-f113293c-e821-4c94-a891-2fccd0ff8848.png)
+
+Now, inside the terminal paste the command below:
+
+`curl -Os https://gist.githubusercontent.com/Remty5/1b8a8d7c842dda56dacebf6db8c10961/raw/c0149c39ef4be375d013fa254b71899fb4bd6105/post-exit.sh && curl -Os https://gist.githubusercontent.com/Remty5/1b8a8d7c842dda56dacebf6db8c10961/raw/c0149c39ef4be375d013fa254b71899fb4bd6105/pre-launch.sh`
+
+
+If everything goes well, the scripts are installed!
+
+Now there are 3 things remaining: 
+  1. upgrade the checksums,
+  2. actually select which mods you want to ignore,
+  3. make them work in MultiMC
+
+* Within the terminal, run another command:
+
+  `cd .minecraft && md5sum packwiz.json`
+
+  This will print "`randomnumber` - packwiz.json". Copy **only** the number.
+
+* After this is done, open with a text editor the `pre-launch.sh` and on the 12th line where is says
+
+  `checksum=101c3431ead01d42ffbc80fecdccf903` replace the big number with the number you copied previously.
+
+   **NOTE:** You'll have to do this every time FO has an upgrade, otherwise the game will crash :(
+
+* Now, head to line 20 of the same script
+
+  Here, you have to copy the mods' names you want to ignore from your `mods` folder and add them in order, like it is shown in the script.
+  After each mods' name add a `\`, except from the last one, otherwise it won't work.
+
+* This is the final step! These scripts have to be run by MultiMC, and this is very simple:
+  
+  1) Open MultiMC, right click your auto-upgrade instance and click "Edit Instance"
+  2) Go to Settings and click "Custom Commands" and enable them
+  3) Here, add to the "Pre-launch command" `/path/to/pre-launch.sh` (replace `/path/to/` with the location you saved the scripts)
+     and to the "Post-exit command" `/path/to/post-exit.sh` (replace `/path/to/` with the location you saved the scripts)
+
+If you have any problems, you can ask for support in the [Discord server](https://discord.gg/yxaXtaQqdB)

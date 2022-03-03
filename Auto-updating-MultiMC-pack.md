@@ -34,7 +34,7 @@ That's the time when you'll have to download a new version of the MultiMC pack, 
 
 ### Can I ignore some of the mods?
 
-There's a workaround which is tested in Linux and will probably work in MacOS, but **not** in Windows..
+There is no official procedure for this yet, but [workaround by Remty5](https://github.com/Fabulously-Optimized/fabulously-optimized/issues/81) which has been tested in Linux and will probably work in MacOS, but **not** in Windows. 
 
 * First things first you have to install the scripts that will ignore the mods.. Open your file manager and select the folder you want to install the scripts that will ignore the mods you'll select (Suggested: the instance's folder). Then, right click within the folder and select "Open Terminal". If this option does not exist in your Mac, you could use [this](https://www.petenetlive.com/KB/Article/0001060) tutorial (or Google it 😅)
 
@@ -76,4 +76,4 @@ Now there are 3 things remaining:
   3) Here, add to the "Pre-launch command" `/path/to/pre-launch.sh` (replace `/path/to/` with the location you saved the scripts)
      and to the "Post-exit command" `/path/to/post-exit.sh` (replace `/path/to/` with the location you saved the scripts)
 
-If you have any problems, you can ask for support in the [Discord server](https://discord.gg/yxaXtaQqdB)
+If you have any problems, you can ask for support in the [Discord server](https://discord.gg/yxaXtaQqdB). This tutorial was made by RaptaG.

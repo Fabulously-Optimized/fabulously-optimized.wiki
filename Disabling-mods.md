@@ -40,7 +40,7 @@ Notes:
 
 ### MultiMC (auto-update)
 
-Unfortunately, the normal MultiMC method won't work with this as it redownloads disabled mods on launch. See [issue #81](https://github.com/Fabulously-Optimized/fabulously-optimized/issues/81) for a workaround.
+Unfortunately, the normal MultiMC method won't work with this as it redownloads disabled mods on launch. There is a workaround for Linux (and possibly macOS) though, [written here](https://github.com/Fabulously-Optimized/fabulously-optimized/wiki/Auto-updating-MultiMC-pack#can-i-ignore-some-of-the-mods).
  
 ### Minecraft Launcher (vanilla)
 

@@ -6,7 +6,7 @@ Getting [🦸 Cape](https://github.com/Fabulously-Optimized/fabulously-optimized
 
 Comparison with [🧰 Forge](https://github.com/Fabulously-Optimized/fabulously-optimized/wiki/Give-up-Forge) | [🇴​🇫 Optifine](https://github.com/Fabulously-Optimized/fabulously-optimized/wiki/Give-up-Optifine) | [🔣 Other modpacks](https://github.com/Fabulously-Optimized/fabulously-optimized/wiki/Principles)
 
-You can help by [❤️ Supporting the pack](https://github.com/Fabulously-Optimized/fabulously-optimized/wiki/Supporting-the-pack) | [🌐 Translating mods](https://github.com/Fabulously-Optimized/fabulously-optimized/wiki/Language-support)
+You can help by [❤️ Supporting the pack](https://github.com/Fabulously-Optimized/fabulously-optimized/blob/main/CONTRIBUTING.md) | [🌐 Translating mods](https://github.com/Fabulously-Optimized/fabulously-optimized/wiki/Language-support)
 
 More info about [🔢 Version support](https://github.com/Fabulously-Optimized/fabulously-optimized/wiki/Version-support-FAQ) | [🎛️ Changed options](https://github.com/Fabulously-Optimized/fabulously-optimized/wiki/Changed-options) | [🙅 Mods that won't be added](https://github.com/Fabulously-Optimized/fabulously-optimized/wiki/Mods-that-won't-be-included) | [🔃 MultiMC (auto-update)](https://github.com/Fabulously-Optimized/fabulously-optimized/wiki/Auto-updating-MultiMC-pack) | [🗄️ Server setup](https://github.com/Fabulously-Optimized/fabulously-optimized/wiki/Server-setup)
 
